@@ -10,6 +10,7 @@
 * install `garden` with `curl -sL https://get.garden.io/install.sh | bash`
 * Run through the steps described on <https://docs.garden.io/guides/local-kubernetes>
 * Initialize a garden environment using `garden plugins local-kubernetes cluster-init`
+  * **important:** you need to be in the root project `kwiz/`
 * Ensure that all base services are running using `microk8s.kubectl get --all-namespaces pods`
 
 # K8s Dashboard
