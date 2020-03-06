@@ -1,12 +1,13 @@
 # Requirements
 * `docker`
-* `kubectl`
-* `kubectx` (recommended)
+* `kubectl` [install instructions](https://kubernetes.io/docs/tasks/tools/install-kubectl/)
+* `kubectx` (recommended) [install instructions](https://github.com/ahmetb/kubectx#installation)
 * `ufw` (recommended)
 
 # Initial Setup
 * Install `microk8s` as described on <https://microk8s.io/docs/>
 * Run `microk8s.inspect` and fix any issues with the provided commands
+* install `garden` with `curl -sL https://get.garden.io/install.sh | bash`
 * Run through the steps described on <https://docs.garden.io/guides/local-kubernetes>
 * Initialize a garden environment using `garden plugins local-kubernetes cluster-init`
 * Ensure that all base services are running using `microk8s.kubectl get --all-namespaces pods`
