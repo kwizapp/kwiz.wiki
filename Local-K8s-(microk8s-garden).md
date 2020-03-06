@@ -19,3 +19,6 @@
 * Setup proxy access to the cluster using `microk8s.kubectl proxy`
 * Open <http://localhost:8001/api/v1/namespaces/kube-system/services/https:kubernetes-dashboard:/proxy>
 * Login using the previously extracted token
+
+# Working with Garden
+* Run the application in development mode using `garden dev`
