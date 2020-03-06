@@ -1,0 +1,21 @@
+# Requirements
+* `docker`
+* `kubectl`
+* `kubectx` (recommended)
+* `ufw` (recommended)
+
+# Initial Setup
+* Install `microk8s` as described on <https://microk8s.io/docs/>
+* Run `microk8s.inspect` and fix any issues with the provided commands
+* Run through the steps described on <https://docs.garden.io/guides/local-kubernetes>
+* Initialize a garden environment using `garden plugins local-kubernetes cluster-init`
+* Ensure that all base services are running using `microk8s.kubectl get --all-namespaces pods`
+
+# K8s Dashboard
+* Enable the k8s `dashboard` using `microk8s.enable dashboard`
+* Get the access token using
+  * `token=$(microk8s.kubectl -n kube-system get secret | grep default-token | cut -d " " -f1)`
+  * `microk8s.kubectl -n kube-system describe secret $token`
+* Setup proxy access to the cluster using `microk8s.kubectl proxy`
+* Open <http://localhost:8001/api/v1/namespaces/kube-system/services/https:kubernetes-dashboard:/proxy>
+* Login using the previously extracted token
