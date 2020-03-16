@@ -1,3 +1,5 @@
+### kwiz documentation
+---
 [Home](https://github.com/kwizapp/kwiz/wiki)
 
 [Architecture](https://github.com/kwizapp/kwiz/wiki/Architecture)
