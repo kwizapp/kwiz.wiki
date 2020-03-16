@@ -1,1 +1,1 @@
-Custom Sidebar
+[Architecture](https://github.com/kwizapp/kwiz/wiki/Architecture)
