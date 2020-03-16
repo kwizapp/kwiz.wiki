@@ -1,4 +1,11 @@
-# Project Description
+1. [Project Architecture](https://github.com/kwizapp/kwiz/wiki/Architecture)
+2. [Development](https://github.com/kwizapp/kwiz/wiki/Development)
+2. [Datasets](https://github.com/kwizapp/kwiz/wiki/Datasets)
+3. [APIs](https://github.com/kwizapp/kwiz/wiki/APIs)
+4. [Testing](https://github.com/kwizapp/kwiz/wiki/Testing)
+4. [FAQ and Troubleshooting](https://github.com/kwizapp/kwiz/wiki/FAQ)
+
+## Project Description
 
 The premise of our game, which we call Kwiz, is to answer movie-related questions based on movie posters (we use movie as a general term, which also includes series). After starting the game, players are shown a blurred image of a movie poster that increasingly unblurs over the course of a short time period. As soon as players are ready to answer the question, they can tap the screen and are presented with a question related to the respective movie (e.g., “What is the name of the movie?”). The more seconds remain before tapping the screen, the more points users can collect with a correct answer. When guessing correctly, users can choose to double their points with a more challenging bonus question (e.g., “When was the movie released?”). Alternatively, users can collect their points and continue with the game until their lives have been depleted.
 
@@ -17,14 +24,6 @@ Furthermore, the single-player MVP could also be extended with additional featur
 * … a more gamified “Fruit Ninja” mode where wrong facts need to be slashed
 
 **TODO:** Add mockup images
-
-# TOC
-1. [Architecture](https://github.com/kwizapp/kwiz/wiki/Architecture)
-2. [Development](https://github.com/kwizapp/kwiz/wiki/Development)
-2. [Datasets](https://github.com/kwizapp/kwiz/wiki/Datasets)
-3. [APIs](https://github.com/kwizapp/kwiz/wiki/APIs)
-4. [Testing](https://github.com/kwizapp/kwiz/wiki/Testing)
-4. [FAQ and Troubleshooting](https://github.com/kwizapp/kwiz/wiki/FAQ)
 
 # Course Resources
 - [Course Website](https://www.ifi.uzh.ch/en/seal/teaching/courses/ase.html)
