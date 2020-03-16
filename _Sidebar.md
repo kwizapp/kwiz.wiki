@@ -1,4 +1,4 @@
-**kwiz documentation**
+**kwiz**
 ---
 [Home](https://github.com/kwizapp/kwiz/wiki)
 
