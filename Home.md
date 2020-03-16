@@ -1,3 +1,5 @@
+![kwiz-logo](https://avatars2.githubusercontent.com/u/61687487?s=100&v=4)
+
 1. [Project Architecture](https://github.com/kwizapp/kwiz/wiki/Architecture)
 2. [Development](https://github.com/kwizapp/kwiz/wiki/Development)
 2. [Datasets](https://github.com/kwizapp/kwiz/wiki/Datasets)
