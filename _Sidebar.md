@@ -5,7 +5,7 @@
   * [CI / CD](https://github.com/kwizapp/kwiz/wiki/Continuous-Integration-&-Deployment)
   * [Testing & Code Quality](https://github.com/kwizapp/kwiz/wiki/Testing-&-QA)
 
-[**Development Environment**](https://github.com/kwizapp/kwiz/wiki/Development)
+[**Development**](https://github.com/kwizapp/kwiz/wiki/Development)
 
 [**FAQ**](https://github.com/kwizapp/kwiz/wiki/FAQ)
 
