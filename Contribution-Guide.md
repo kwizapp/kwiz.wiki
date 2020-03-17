@@ -6,7 +6,7 @@ We use GitHub Kanban Boards to plan the implementation of the application and to
 
 ![kwiz-kanban-board](https://user-images.githubusercontent.com/22471485/76835353-33cc4c80-682f-11ea-823e-52d65b53799b.png)
 
-The Kanban Board can be found [here](https://github.com/kwizapp/kwiz/projects)
+The main Kanban Board can be found [here](https://github.com/orgs/kwizapp/projects)
 
 ### Workflow
 To manage changes to the source code, we use a simplified Gitflow Workflow. The master branch serves as the release branch and is automatically deployed using CI. The dev branch contains the latest changes to the source code that have not been released yet. Feature branches are created for each new feature in development. Merging changes from feature branches to the dev branch or from the dev branch to the master branch involves **making a pull request** and **going through a review/approval cycle**.
