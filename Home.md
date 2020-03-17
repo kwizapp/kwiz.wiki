@@ -19,8 +19,3 @@ Furthermore, the single-player MVP could also be extended with additional featur
 * … a more gamified “Fruit Ninja” mode where wrong facts need to be slashed
 
 ![frontend mockups](https://user-images.githubusercontent.com/22471485/76832129-0bd9ea80-6829-11ea-8af1-ab222e4002aa.png)
-
-# Course Resources
-- [Course Website](https://www.ifi.uzh.ch/en/seal/teaching/courses/ase.html)
-- [Edmodo](https://new.edmodo.com/groups/advanced-software-engineering-spring-2020-31153129)
-- [Project Instructions](https://pasqualesalza.github.io/uzh-ase-spring-2020/project_instructions)
