@@ -14,3 +14,5 @@
 [Testing](https://github.com/kwizapp/kwiz/wiki/Testing)
 
 [FAQ](https://github.com/kwizapp/kwiz/wiki/FAQ)
+
+[Links](https://github.com/kwizapp/kwiz/wiki/Links)
