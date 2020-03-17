@@ -10,6 +10,3 @@ The main Kanban Board can be found [here](https://github.com/orgs/kwizapp/projec
 
 ### Workflow
 To manage changes to the source code, we use a simplified Gitflow Workflow. The master branch serves as the release branch and is automatically deployed using CI. The dev branch contains the latest changes to the source code that have not been released yet. Feature branches are created for each new feature in development. Merging changes from feature branches to the dev branch or from the dev branch to the master branch involves **making a pull request** and **going through a review/approval cycle**.
-
-### Code Quality
-To ensure good code quality, we use the Sonarcloud platform to run static analysis on our code, and apply appropriate ESLint rules across our projects. Furthermore, all code is formatted using Prettier to ensure consistency. Github Actions run on each commit in a PR and ensure that both lint rules and formatting are adhered to.
