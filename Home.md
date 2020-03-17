@@ -18,7 +18,7 @@ Furthermore, the single-player MVP could also be extended with additional featur
 * … varying levels of difficulty, either by choice or automatic increase
 * … a more gamified “Fruit Ninja” mode where wrong facts need to be slashed
 
-**TODO:** Add mockup images
+![frontend mockups](https://user-images.githubusercontent.com/22471485/76832129-0bd9ea80-6829-11ea-8af1-ab222e4002aa.png)
 
 # Course Resources
 - [Course Website](https://www.ifi.uzh.ch/en/seal/teaching/courses/ase.html)
