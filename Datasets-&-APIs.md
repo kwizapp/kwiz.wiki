@@ -15,4 +15,4 @@ Initially, the plan was to use the dataset **movielens-20m-posters-for-machine-l
 
 https://www.kaggle.com/ghrzarea/movielens-20m-posters-for-machine-learning
 
-But after realizing that this dataset yields very low fidelity links to posters, we decided to drop this dataset and opt for a better one (see above).
+But after realizing that this dataset yields very low fidelity links to posters and does not provide a mapping of imdb-ids to poster, we decided to drop this dataset and opt for an API instead.
