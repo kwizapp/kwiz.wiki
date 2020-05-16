@@ -1,5 +1,15 @@
-## GitHub Actions
+## Code Check
 
-The newly introduced GitHub actions are used to build, format/lint, test and deploy our micro-services to Heroku.
+Formatting, linting, ...
 
-The detailed action scripts can be found within the root folder of the respective repositories (`.github/workflows`).
+## Testing
+
+Test...
+
+## Build
+
+Build...
+
+## Deploy
+
+Deploy...
