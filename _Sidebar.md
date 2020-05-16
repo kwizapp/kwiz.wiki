@@ -24,6 +24,6 @@
 
 [**API Reference**](https://github.com/kwizapp/kwiz/wiki/API-Reference)
 
-[**Contribution Guidelines**](https://github.com/kwizapp/kwiz/wiki/Contribution-Guidelines)
+[**Contributions**](https://github.com/kwizapp/kwiz/wiki/Contributions)
 
 [**Further Resources**](https://github.com/kwizapp/kwiz/wiki/Further-Resources)
