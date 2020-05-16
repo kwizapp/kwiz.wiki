@@ -1,13 +1,27 @@
-[**Project**](https://github.com/kwizapp/kwiz/wiki)
-  * [Architecture](https://github.com/kwizapp/kwiz/wiki/Architecture)
-  * [Datasets](https://github.com/kwizapp/kwiz/wiki/Datasets)
-  * [APIs](https://github.com/kwizapp/kwiz/wiki/APIs)
-  * [CI / CD](https://github.com/kwizapp/kwiz/wiki/Continuous-Integration-&-Deployment)
-  * [Testing & Code Quality](https://github.com/kwizapp/kwiz/wiki/Testing-&-QA)
+[**Table of Contents**](https://github.com/kwizapp/kwiz/wiki)
+
+[**Project Overview**](https://github.com/kwizapp/kwiz/wiki/Project)
+
+- [Introduction](https://github.com/kwizapp/kwiz/wiki/Project)
+- [Datasets](https://github.com/kwizapp/kwiz/wiki/Datasets)
+
+[**Architecture**](https://github.com/kwizapp/kwiz/wiki/Architecture)
+
+- [Poster Service](https://github.com/kwizapp/kwiz/wiki/Poster-Service)
+- [Metadata Service](https://github.com/kwizapp/kwiz/wiki/Metadata-Service)
+- [Nest API](https://github.com/kwizapp/kwiz/wiki/Nest-API)
+- [Ionic App](https://github.com/kwizapp/kwiz/wiki/Ionic-App)
 
 [**Development**](https://github.com/kwizapp/kwiz/wiki/Development)
-  * [Contribution Guide](https://github.com/kwizapp/kwiz/wiki/Contribution-Guide)
 
-[**FAQ**](https://github.com/kwizapp/kwiz/wiki/FAQ)
+- [API Reference](https://github.com/kwizapp/kwiz/wiki/APIs)
+- [Code Quality](https://github.com/kwizapp/kwiz/wiki/Testing-&-QA)
+- [Continuous Integration](https://github.com/kwizapp/kwiz/wiki/Continuous-Integration-&-Deployment)
+- [Dependency Management](https://github.com/kwizapp/kwiz/wiki/Dependency-Management)
+- [Git Workflow](https://github.com/kwizapp/kwiz/wiki/Git-Workflow)
+- [Shipping](https://github.com/kwizapp/kwiz/wiki/Shipping)
+- [Testing](https://github.com/kwizapp/kwiz/wiki/Testing-&-QA)
 
-[**Links**](https://github.com/kwizapp/kwiz/wiki/Links)
+[**Contribution Guidelines**](https://github.com/kwizapp/kwiz/wiki/Contribution-Guide)
+
+[**Further Resources**](https://github.com/kwizapp/kwiz/wiki/Links)
