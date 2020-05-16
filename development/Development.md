@@ -1,5 +1,3 @@
-# Development
-
 ## Requirements
 
 As the entire `Kwiz` stack is built on top of NodeJS, you need only a few tools to start developing:

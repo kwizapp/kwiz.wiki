@@ -1,5 +1,3 @@
-# Roadmap
-
 ## Related Movies
 
 Computing questions based on a set of related movies, rather than showing the movie in question alongside three randomly chosen movies, would provide the foundation for many other features (some of which are also described here).

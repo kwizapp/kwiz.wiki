@@ -1,5 +1,3 @@
-# Metadata Service
-
 ![Metadata Service](Metadata-Service.png)
 
 ...

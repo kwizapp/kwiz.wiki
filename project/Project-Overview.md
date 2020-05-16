@@ -1,5 +1,3 @@
-# Project Overview
-
 <!-- TODO: replace the mockups with real app screens -->
 
 ![frontend mockups](https://user-images.githubusercontent.com/22471485/76832129-0bd9ea80-6829-11ea-8af1-ab222e4002aa.png)

@@ -1,5 +1,3 @@
-# Poster Service
-
 ![Poster Service](Poster-Service.png)
 
 ...

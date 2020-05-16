@@ -1,5 +1,3 @@
-# Datasets
-
 Datasets and APIs provide the backbone for the functionality of our application. Kwiz depends on two main sources of information:
 
 - `The Movies Dataset` as published on [Kaggle](https://www.kaggle.com/rounakbanik/the-movies-dataset)

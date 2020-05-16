@@ -1,5 +1,3 @@
-# Version Control
-
 We use Git to collaboratively work on the same code base and manage different versions of the code. GitHub is used as a remote repository and to create an organization and structure for the different repositories of our application.
 
 ## Simplified Git-Flow
