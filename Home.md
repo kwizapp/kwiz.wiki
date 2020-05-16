@@ -16,11 +16,11 @@ The following provides a short overview of our documentation structure:
 
 ## Development
 
-> Introduces and motivates the development and devops practices that we have applied to our project.
+> Introduces and motivates the development and devops practices (as taught in the course) that we have applied to our project by means of automated systems or tooling.
 
 ## Contribution Guidelines
 
-> Introduces the guidelines that we have developed and tried to follow while working on the Kwiz project.
+> Introduces the guidelines that we have developed and tried to follow while collaborating on the Kwiz project. These are also the guidelines that we would suggest any further contributors follow, if this were an active open source project.
 
 ## Further Resources
 
