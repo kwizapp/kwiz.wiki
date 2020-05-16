@@ -4,6 +4,7 @@
 
 - [Introduction](https://github.com/kwizapp/kwiz/wiki/Project)
 - [Datasets](https://github.com/kwizapp/kwiz/wiki/Datasets)
+- [Roadmap](https://github.com/kwizapp/kwiz/wiki/Roadmap)
 
 [**Architecture**](https://github.com/kwizapp/kwiz/wiki/Architecture)
 
