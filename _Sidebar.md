@@ -6,7 +6,7 @@
 - [Datasets](https://github.com/kwizapp/kwiz/wiki/Datasets)
 - [Roadmap](https://github.com/kwizapp/kwiz/wiki/Roadmap)
 
-[**Architecture**](https://github.com/kwizapp/kwiz/wiki/Architecture)
+[**Architecture**](https://github.com/kwizapp/kwiz/wiki/architecture/architecture.md)
 
 - [Ionic App](https://github.com/kwizapp/kwiz/wiki/Ionic-App)
 - [Nest API](https://github.com/kwizapp/kwiz/wiki/Nest-API)
