@@ -1,5 +1,11 @@
 # Roadmap
 
+## Related Movies
+
+Computing questions based on a set of related movies, rather than showing the movie in question alongside three randomly chosen movies, would provide the foundation for many other features (some of which are also described here).
+
+<!-- TODO: extend/reword this section -->
+
 ## Additional Question Types
 
 Optionally, in the future, the current state of the game can be extended with additional question types by combining the existing dataset with more external datasets and API resources.
@@ -14,9 +20,10 @@ Such question types could allow for guessing...
 
 - … a “multiplayer mode” with online scoreboards and playing against friends
 
-## Difficulty Levels
+## Game Parameters
 
 - … varying levels of difficulty, either by choice or automatic increase
+- ... choice of movies to be played with (e.g., based on genres or time-frames)
 
 ## "Movie Ninja"
 
