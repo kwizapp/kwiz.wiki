@@ -1,8 +1,8 @@
 ![Poster Service](architecture/Poster-Service.png)
 
-\> Micro — Asynchronous HTTP microservices
+> Micro — Asynchronous HTTP microservices
 
-\<https://github.com/zeit/micro\>
+<https://github.com/zeit/micro>
 
 This will act as a service that provides an access layer for the OMDB API. The service gets an IMDb-ID as a param and queries the OMDB API, after which it gets movie metadata and a high-fidelity poster path. We do not need any of the metadata besides the poster path.
 
