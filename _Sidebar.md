@@ -18,11 +18,12 @@
 - [Continuous Integration](https://github.com/kwizapp/kwiz/wiki/Continuous-Integration)
 - [Deployment](https://github.com/kwizapp/kwiz/wiki/Deployment)
 - [Dependency Management](https://github.com/kwizapp/kwiz/wiki/Dependency-Management)
-- [Git Workflow](https://github.com/kwizapp/kwiz/wiki/Git-Workflow)
+- [Project Planning](https://github.com/kwizapp/kwiz/wiki/Project-Planning)
 - [Testing](https://github.com/kwizapp/kwiz/wiki/Testing)
+- [Version Control](https://github.com/kwizapp/kwiz/wiki/Version-Control)
 
 [**API Reference**](https://github.com/kwizapp/kwiz/wiki/API-Reference)
 
-[**Contribution Guidelines**](https://github.com/kwizapp/kwiz/wiki/Contribution-Guide)
+[**Contribution Guidelines**](https://github.com/kwizapp/kwiz/wiki/Contribution-Guidelines)
 
-[**Further Resources**](https://github.com/kwizapp/kwiz/wiki/Links)
+[**Further Resources**](https://github.com/kwizapp/kwiz/wiki/Further-Resources)
