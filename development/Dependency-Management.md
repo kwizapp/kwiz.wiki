@@ -4,4 +4,4 @@ To ensure our project dependencies stay up-to-date, we use <https://dependabot.c
 
 While it would also be possible to have `Dependabot` automatically merge dependencies based on CI status and predefined rules, we have decided to manually approve any changes to our application dependencies.
 
-One example of such a `Dependabot PR` can be found here: <https://github.com/kwizapp/ionic-app/pull/141>
+One example of a `Dependabot PR` can be found here: <https://github.com/kwizapp/ionic-app/pull/141>
