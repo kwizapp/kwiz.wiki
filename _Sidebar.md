@@ -11,7 +11,6 @@
 - [Nest API](https://github.com/kwizapp/kwiz/wiki/Nest-API)
 - [Metadata Service](https://github.com/kwizapp/kwiz/wiki/Metadata-Service)
 - [Poster Service](https://github.com/kwizapp/kwiz/wiki/Poster-Service)
-- [API Reference](https://github.com/kwizapp/kwiz/wiki/APIs)
 
 [**Development**](https://github.com/kwizapp/kwiz/wiki/Development)
 
@@ -21,6 +20,8 @@
 - [Dependency Management](https://github.com/kwizapp/kwiz/wiki/Dependency-Management)
 - [Git Workflow](https://github.com/kwizapp/kwiz/wiki/Git-Workflow)
 - [Testing](https://github.com/kwizapp/kwiz/wiki/Testing)
+
+[**API Reference**](https://github.com/kwizapp/kwiz/wiki/API-Reference)
 
 [**Contribution Guidelines**](https://github.com/kwizapp/kwiz/wiki/Contribution-Guide)
 

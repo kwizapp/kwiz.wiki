@@ -1,6 +1,7 @@
-# APIs
+# API Reference
 
 ## Poster Service
+
 [Go to Repository](https://github.com/kwizapp/poster-service)
 
 This service is responsible for returning urls of movie poster images for a specific `IMDb id`. It acts as a middleware and talks directly to https://www.omdbapi.com/. From there it fetches the poster-url and returns it.
@@ -41,6 +42,7 @@ http://localhost:3002/?id=tt3896198&size=450
 ```
 
 ## Metadata Service
+
 [Go to Repository](https://github.com/kwizapp/metadata-service)
 
 This service provides metadata for movies. The `metadata-service` API is simple and provides two main modes of operation:
