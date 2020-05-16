@@ -1,3 +1,5 @@
+While we have finished an initial `v1.0.0` of `Kwiz`, there are many ideas left to be implemented. We have added ideas for future work to a `v2.0.0` milestone and dedicate this space to shortly introduce the most prominent ones.
+
 ## Related Movies
 
 Computing questions based on a set of related movies, rather than showing the movie in question alongside three randomly chosen movies, would provide the foundation for many other features (some of which are also described here).
