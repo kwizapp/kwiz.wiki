@@ -20,7 +20,7 @@ The following provides a short overview of our documentation structure:
 
 > Provides an overview of all the APIs that we have developed for the purposes of our application.
 
-**Contribution Guidelines**
+**Contributions**
 
 > Introduces the guidelines that we have developed and tried to follow while collaborating on the Kwiz project. These are also the guidelines that we would suggest any further contributors follow, if this were an active open source project.
 
