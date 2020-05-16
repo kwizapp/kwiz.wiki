@@ -7,4 +7,4 @@ Datasets and APIs provide the backbone for the functionality of our application.
 
 Each of the data sources used in `Kwiz` is managed by a separate microservice. More specifically, the `metadata-service` returns metadata for a given movie whereas the `poster-service` returns a movie poster for a given IMDb.
 
-More information on the structure of our microservices can be found in the [Architecture](https://github.com/kwizapp/kwiz/wiki/Architecture) section of the wiki.
+More information on the structure of our microservices can be found in the [Architecture](Architecture) section of the wiki.

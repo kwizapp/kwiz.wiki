@@ -8,10 +8,10 @@
 
 [**Architecture**](https://github.com/kwizapp/kwiz/wiki/Architecture)
 
-- [Poster Service](https://github.com/kwizapp/kwiz/wiki/Poster-Service)
-- [Metadata Service](https://github.com/kwizapp/kwiz/wiki/Metadata-Service)
-- [Nest API](https://github.com/kwizapp/kwiz/wiki/Nest-API)
 - [Ionic App](https://github.com/kwizapp/kwiz/wiki/Ionic-App)
+- [Nest API](https://github.com/kwizapp/kwiz/wiki/Nest-API)
+- [Metadata Service](https://github.com/kwizapp/kwiz/wiki/Metadata-Service)
+- [Poster Service](https://github.com/kwizapp/kwiz/wiki/Poster-Service)
 - [API Reference](https://github.com/kwizapp/kwiz/wiki/APIs)
 
 [**Development**](https://github.com/kwizapp/kwiz/wiki/Development)
