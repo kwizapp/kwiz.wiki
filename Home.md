@@ -1,5 +1,3 @@
-# Table of Contents
-
 Welcome to the Kwiz wiki!
 
 This wiki describes the project (`Kwiz`) that we (Alex Scheitlin, Roland Schläfli, and Nik Zaugg) have worked on as part of our course on `Advanced Software Engineering` at the `University of Zurich`.
