@@ -23,3 +23,7 @@ The following provides a short overview of our documentation structure:
 **Contribution Guidelines**
 
 > Introduces the guidelines that we have developed and tried to follow while collaborating on the Kwiz project. These are also the guidelines that we would suggest any further contributors follow, if this were an active open source project.
+
+**Further Resources**
+
+> Lists some important auxiliary resources (e.g., the course website).
