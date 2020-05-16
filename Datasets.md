@@ -1,18 +1,10 @@
-We will be mainly using two datasets. Additionally, we will be deloying one microservice per dataset, which allows for separation of concerns. The `metadata-service` will return metadata for a given movie whereas the `poster-service` will return a movie poster for a given IMDb.
+# Datasets
 
-### Movie Metadata
-https://www.kaggle.com/rounakbanik/the-movies-dataset
+Datasets and APIs provide the backbone for the functionality of our application. Kwiz depends on two main sources of information:
 
-### Movie Posters
-https://www.omdbapi.com/
+- `The Movies Dataset` as published on [Kaggle](https://www.kaggle.com/rounakbanik/the-movies-dataset)
+- `The Open Movie Database` as exposed through an [API](https://omdbapi.com/)
 
-This will act as a service that provides an access layer for the OMDB API. The service gets an IMDb-ID as a param and queries the OMDB API, after which it gets movie metadata and a high-fidelity poster path. We do not need any of the metadata besides the poster path.
+Each of the data sources used in `Kwiz` is managed by a separate microservice. More specifically, the `metadata-service` returns metadata for a given movie whereas the `poster-service` returns a movie poster for a given IMDb.
 
-Here we need to register for an API key [here](https://www.omdbapi.com/apikey.aspx).
-
-### Why we discarded one dataset
-Initially, the plan was to use the dataset **movielens-20m-posters-for-machine-learning**.
-
-https://www.kaggle.com/ghrzarea/movielens-20m-posters-for-machine-learning
-
-But after realizing that this dataset yields very low fidelity links to posters and does not provide a mapping of imdb-ids to poster, we decided to drop this dataset and opt for an API instead.
+More information on the structure of our microservices can be found in the [Architecture](https://github.com/kwizapp/kwiz/wiki/Architecture) section of the wiki.
