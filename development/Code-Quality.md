@@ -1,9 +1,15 @@
-To ensure good code quality, we use the Sonarcloud platform to run static analysis on our code, and apply appropriate ESLint rules across our projects. Furthermore, all code is formatted using Prettier to ensure consistency. Github Actions run on each commit in a PR and ensure that both lint rules and formatting are adhered to.
+## Linting
 
-## (DRAFT) Tooling
+We apply appropriate ESLint rules across our projects...
 
-We use `eslint` and `prettier` to define consistent code formatting and code quality.
+## Code Style / Formatting
 
-To ensure this consistency, we have a central [repository](https://github.com/kwizapp/kwiz-dotfiles) that contains the configuration for the whole organization.
+All code is formatted using Prettier to ensure consistency...
 
-See these [packages](https://github.com/kwizapp/kwiz-dotfiles/packages) for more information.
+## Static Analysis
+
+To ensure good code quality, we use the Sonarcloud platform to run static analysis on our code...
+
+## Consistency
+
+To ensure consistency of linting and formatting rules across repositories, we have created an auxiliary [repository](https://github.com/kwizapp/kwiz-dotfiles) with packages that contain configurations that we can reuse across the entire organization. See the [packages](https://github.com/kwizapp/kwiz-dotfiles/packages) for more information.
