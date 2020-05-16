@@ -1,17 +1,27 @@
-The premise of our game, which we call _Kwiz_, is to answer movie-related questions based on movie posters (we use movie as a general term, which also includes series). After starting the game, players are shown a blurred image of a movie poster that increasingly unblurs over the course of a short time period. As soon as players are ready to answer the question, they can tap the screen and are presented with a question related to the respective movie (e.g., “What is the name of the movie?”). The more seconds remain before tapping the screen, the more points users can collect with a correct answer. When guessing correctly, users can choose to double their points with a more challenging bonus question (e.g., “When was the movie released?”). Alternatively, users can collect their points and continue with the game until their lives have been depleted.
+# Table of Contents
 
-![frontend mockups](https://user-images.githubusercontent.com/22471485/76832129-0bd9ea80-6829-11ea-8af1-ab222e4002aa.png)
+Welcome to the Kwiz wiki!
 
-To incorporate exploration and learning, Kwiz presents users with a few key facts and trivia on a movie once the related questions have been completed. These facts include data from the main dataset (e.g., title and genre) as well as auxiliary data (e.g., movie posters).
+This wiki describes the project (`Kwiz`) that we (Alex Scheitlin, Roland Schläfli, and Nik Zaugg) have worked on as part of our course on `Advanced Software Engineering` at the `University of Zurich`.
 
-Optionally, in the future, the previously described MVP of the game can be extended with additional question types by combining the existing dataset with external API resources. Such question types could include guessing...
+The following provides a short overview of our documentation structure:
 
-- … the overall rating of a movie.
-- … if a particular actor played in a movie
-- … how much the production of a movie cost
+## Project Overview
 
-Furthermore, the single-player MVP could also be extended with additional features like …
+> Introduces our project and the datasets we have used to develop it, as well as the issues we still have on our roadmap.
 
-- … a “multiplayer mode” with online scoreboards and playing against friends
-- … varying levels of difficulty, either by choice or automatic increase
-- … a more gamified “Fruit Ninja” mode where wrong facts need to be slashed
+## Architecture
+
+> Describes the architecture of our microservice application and how we bring everything together using Docker and APIs.
+
+## Development
+
+> Introduces and motivates the development and devops practices that we have applied to our project.
+
+## Contribution Guidelines
+
+> Introduces the guidelines that we have developed and tried to follow while working on the Kwiz project.
+
+## Further Resources
+
+> XYZ

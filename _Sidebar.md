@@ -12,10 +12,10 @@
 - [Metadata Service](https://github.com/kwizapp/kwiz/wiki/Metadata-Service)
 - [Nest API](https://github.com/kwizapp/kwiz/wiki/Nest-API)
 - [Ionic App](https://github.com/kwizapp/kwiz/wiki/Ionic-App)
+- [API Reference](https://github.com/kwizapp/kwiz/wiki/APIs)
 
 [**Development**](https://github.com/kwizapp/kwiz/wiki/Development)
 
-- [API Reference](https://github.com/kwizapp/kwiz/wiki/APIs)
 - [Code Quality](https://github.com/kwizapp/kwiz/wiki/Testing-&-QA)
 - [Continuous Integration](https://github.com/kwizapp/kwiz/wiki/Continuous-Integration-&-Deployment)
 - [Dependency Management](https://github.com/kwizapp/kwiz/wiki/Dependency-Management)
