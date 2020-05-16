@@ -18,9 +18,9 @@
 
 - [Code Quality](https://github.com/kwizapp/kwiz/wiki/Testing-&-QA)
 - [Continuous Integration](https://github.com/kwizapp/kwiz/wiki/Continuous-Integration-&-Deployment)
+- [Deployment](https://github.com/kwizapp/kwiz/wiki/Deployment)
 - [Dependency Management](https://github.com/kwizapp/kwiz/wiki/Dependency-Management)
 - [Git Workflow](https://github.com/kwizapp/kwiz/wiki/Git-Workflow)
-- [Shipping](https://github.com/kwizapp/kwiz/wiki/Shipping)
 - [Testing](https://github.com/kwizapp/kwiz/wiki/Testing-&-QA)
 
 [**Contribution Guidelines**](https://github.com/kwizapp/kwiz/wiki/Contribution-Guide)
