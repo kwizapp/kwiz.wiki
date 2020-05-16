@@ -2,7 +2,17 @@ We use Git to collaboratively work on the same code base and manage different re
 
 ## Simplified Git-Flow
 
-To manage changes to the source code, we use a simplified [Gitflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow) Workflow. The master branch serves as the release branch and is automatically deployed using CI. The dev branch contains the latest changes to the source code that have not been released yet. Feature branches are created for each new feature in development. Merging changes from feature branches to the dev branch or from the dev branch to the master branch involves **making a pull request** and **going through a manual/automated review/approval cycle**.
+To manage changes to the source code, we use a simplified [Gitflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow) Workflow. The master branch serves as the release branch and is automatically deployed using CI. The dev branch contains the latest changes to the source code that have not been released yet. Feature branches are created for each new feature in development.
+
+Merging changes from feature branches to the dev branch or from the dev branch to the master branch involves **making a pull request** and **going through a manual/automated review/approval cycle**. More specifically, the following restrictions apply for merges:
+
+**PR->dev**
+
+- ...
+
+**dev->master**
+
+- In addition to all of the above,
 
 ## Repository Structure
 
@@ -13,7 +23,7 @@ The structure of the umbrella repository can be broken down as follows:
 - `ionic-app` contains the sources for the application frontend
 - `kwiz-dotfiles` contains shared rulesets that make sure formatting and linting are consistent
 - `kwiz-utils` contains library code that is used in more than one service (DRY)
-- `kwizapp.github.io` contains the sources for our <https://kwizapp.github.io>, our presentation deployment
+- `kwizapp.github.io` contains the sources for <https://kwizapp.github.io>, our presentation deployment
 - `metadata-service` contains the sources for the service managing movie metadata
 - `nest-api` contains the sources for the GraphQL backend
 - `poster-service` contains the sources for the service managing OMDB API requests
