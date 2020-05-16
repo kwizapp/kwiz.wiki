@@ -6,7 +6,7 @@
 - [Datasets](https://github.com/kwizapp/kwiz/wiki/Datasets)
 - [Roadmap](https://github.com/kwizapp/kwiz/wiki/Roadmap)
 
-[**Architecture**](https://github.com/kwizapp/kwiz/wiki/architecture/Architecture.md)
+[**Architecture**](https://github.com/kwizapp/kwiz/wiki/Architecture)
 
 - [Ionic App](https://github.com/kwizapp/kwiz/wiki/Ionic-App)
 - [Nest API](https://github.com/kwizapp/kwiz/wiki/Nest-API)
@@ -16,12 +16,12 @@
 
 [**Development**](https://github.com/kwizapp/kwiz/wiki/Development)
 
-- [Code Quality](https://github.com/kwizapp/kwiz/wiki/Testing-&-QA)
-- [Continuous Integration](https://github.com/kwizapp/kwiz/wiki/Continuous-Integration-&-Deployment)
+- [Code Quality](https://github.com/kwizapp/kwiz/wiki/Code-Quality)
+- [Continuous Integration](https://github.com/kwizapp/kwiz/wiki/Continuous-Integration)
 - [Deployment](https://github.com/kwizapp/kwiz/wiki/Deployment)
 - [Dependency Management](https://github.com/kwizapp/kwiz/wiki/Dependency-Management)
 - [Git Workflow](https://github.com/kwizapp/kwiz/wiki/Git-Workflow)
-- [Testing](https://github.com/kwizapp/kwiz/wiki/Testing-&-QA)
+- [Testing](https://github.com/kwizapp/kwiz/wiki/Testing)
 
 [**Contribution Guidelines**](https://github.com/kwizapp/kwiz/wiki/Contribution-Guide)
 
