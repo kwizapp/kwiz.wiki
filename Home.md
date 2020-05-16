@@ -4,22 +4,22 @@ This wiki describes the project (`Kwiz`) that we (Alex Scheitlin, Roland Schläf
 
 The following provides a short overview of our documentation structure:
 
-## Project Overview
+**Project Overview**
 
 > Introduces our project and the datasets we have used to develop it, as well as the issues we still have on our roadmap.
 
-## Architecture
+**Architecture**
 
-> Describes the architecture of our microservice application and how we bring everything together using Docker and APIs.
+> Describes the architecture of our microservice application and how we integrate everything into a single service.
 
-## Development
+**Development**
 
-> Introduces and motivates the development and devops practices (as taught in the course) that we have applied to our project by means of automated systems or tooling.
+> Introduces and motivates the development and devops practices (as taught in the course) that we have applied to our project by means of automated systems, tooling, and workflows.
 
-## Contribution Guidelines
+**API Reference**
+
+> Provides an overview of all the APIs that we have developed for the purposes of our application.
+
+**Contribution Guidelines**
 
 > Introduces the guidelines that we have developed and tried to follow while collaborating on the Kwiz project. These are also the guidelines that we would suggest any further contributors follow, if this were an active open source project.
-
-## Further Resources
-
-> XYZ
