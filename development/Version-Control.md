@@ -11,7 +11,7 @@ We use separate repositories for the different microservices and combine them, a
 The structure of the umbrella repository can be broken down as follows:
 
 - `ionic-app` contains the sources for the application frontend
-- `kwiz-dotfiles` contains rulesets that make sure formatting and linting is performed consistently across services
+- `kwiz-dotfiles` contains shared rulesets that make sure formatting and linting is performed consistently
 - `kwiz-utils` contains library code that is used in more than one service (DRY)
 - `kwizapp.github.io` contains the sources for our <https://kwizapp.github.io>, our presentation deployment
 - `metadata-service` contains the sources for the service managing movie metadata
