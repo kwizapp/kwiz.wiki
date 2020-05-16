@@ -2,7 +2,6 @@
 
 [**Project Overview**](https://github.com/kwizapp/kwiz/wiki/Project)
 
-- [Introduction](https://github.com/kwizapp/kwiz/wiki/Project)
 - [Datasets](https://github.com/kwizapp/kwiz/wiki/Datasets)
 - [Roadmap](https://github.com/kwizapp/kwiz/wiki/Roadmap)
 
