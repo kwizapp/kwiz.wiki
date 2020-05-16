@@ -1,6 +1,6 @@
 # Architecture
 
-![Kwiz Architecture](00_assets/Architecture.png)
+![Kwiz Architecture](Architecture.png)
 
 `Kwiz` is a cross-platform application built using the [Ionic](https://ionicframework.com/) framework and [React](https://reactjs.org/). This allows for easy deployment to both web and mobile platforms without having to specifically optimize code for each deployment.
 
