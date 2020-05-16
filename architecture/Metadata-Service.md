@@ -1,4 +1,4 @@
-![Metadata Service](Metadata-Service.png)
+![Metadata Service](architecture/Metadata-Service.png)
 
 ...
 

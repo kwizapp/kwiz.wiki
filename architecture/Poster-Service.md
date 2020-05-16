@@ -1,4 +1,4 @@
-![Poster Service](Poster-Service.png)
+![Poster Service](architecture/Poster-Service.png)
 
 ...
 

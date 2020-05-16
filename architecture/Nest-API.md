@@ -1,3 +1,3 @@
-![Nest API](Nest-API.png)
+![Nest API](architecture/Nest-API.png)
 
 ...

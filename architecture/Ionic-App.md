@@ -1,4 +1,4 @@
-![Ionic App](Ionic-App.png)
+![Ionic App](architecture/Ionic-App.png)
 
 ...
 
