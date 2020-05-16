@@ -1,5 +1,3 @@
-## Heroku
-
 All our micro-services are continuously deployed to Heroku.
 
 **Note:** only changes (PRs) to the main branches of the projects will trigger a deployment (either `dev` or `master`).
