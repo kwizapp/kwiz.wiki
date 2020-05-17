@@ -13,8 +13,8 @@ Optionally, in the future, the current state of the game can be extended with ad
 Such question types could allow for guessing...
 
 - … the overall rating of a movie.
-- … if a particular actor played in a movie
-- … how much the production of a movie cost
+- … if a particular actor played in a movie.
+- … how much the production of a movie cost.
 
 **Multiplayer Mode**
 
