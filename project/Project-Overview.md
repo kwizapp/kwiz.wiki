@@ -9,3 +9,18 @@ The premise of our game, which we call _Kwiz_, is to answer movie-related questi
 As soon as players are ready to answer the question, they can tap the screen and are presented with a question related to the respective movie (e.g., “What is the name of the movie?”). The more seconds remain before tapping the screen, the more points users can collect with a correct answer. When guessing correctly, users can choose to double their points with a more challenging bonus question (e.g., “When was the movie released?”). Alternatively, users can collect their points and continue with the game until their lives have been depleted.
 
 To incorporate exploration and learning, Kwiz presents users with a few key facts and trivia on a movie once the related questions have been completed. These facts include data from the main dataset (e.g., title and genre) as well as auxiliary data (e.g., movie posters).
+
+## Repository Structure
+
+We use separate repositories for the different microservices and combine them, alongside several auxiliary repositories, in an umbrella repository that is used for documentation, project planning, and files that need to be shared across all services (e.g., `docker-compose.yml`).
+
+The structure of the umbrella repository can be broken down as follows:
+
+- `ionic-app` contains the sources for the application frontend
+- `kwiz-dotfiles` contains shared rulesets that make sure formatting and linting are consistent
+- `kwiz-utils` contains library code that is used in more than one service (DRY)
+- `kwizapp.github.io` contains the sources for <https://kwizapp.github.io>, our presentation deployment
+- `metadata-service` contains the sources for the service managing movie metadata
+- `nest-api` contains the sources for the GraphQL backend
+- `poster-service` contains the sources for the service managing OMDB API requests
+- `wiki` contains the documentation sources (the ones you are reading) in a `.md` format
