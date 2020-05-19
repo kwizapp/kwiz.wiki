@@ -14,6 +14,7 @@
 
 [**Development**](https://github.com/kwizapp/kwiz/wiki/Development)
 
+- [Design](https://github.com/kwizapp/kwiz/wiki/Design)
 - [Code Quality](https://github.com/kwizapp/kwiz/wiki/Code-Quality)
 - [Continuous Integration](https://github.com/kwizapp/kwiz/wiki/Continuous-Integration)
 - [Deployment](https://github.com/kwizapp/kwiz/wiki/Deployment)
