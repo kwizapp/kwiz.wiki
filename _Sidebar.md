@@ -1,6 +1,4 @@
-[**Table of Contents**](https://github.com/kwizapp/kwiz/wiki)
-
-[**Project Overview**](https://github.com/kwizapp/kwiz/wiki/Project-Overview)
+[**Kwiz App**](https://github.com/kwizapp/kwiz/wiki)
 
 - [Datasets](https://github.com/kwizapp/kwiz/wiki/Datasets)
 - [Roadmap](https://github.com/kwizapp/kwiz/wiki/Roadmap)
