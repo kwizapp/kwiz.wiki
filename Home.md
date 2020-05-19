@@ -2,6 +2,9 @@ Welcome to the Kwiz wiki!
 
 **TODO**: add nice project images
 
+- [ ] merge this page with the Project OVerview Page
+- [ ] add repository structure from 'Version Control' 
+
 This wiki describes the project (`Kwiz`) that we ([Alex Scheitlin](https://github.com/alexscheitlin), [Roland Schläfli](https://github.com/rschlaefli), and [Nik Zaugg](https://github.com/nikzaugg/)) have worked on as part of our course on `Advanced Software Engineering` at the `University of Zurich`.
 
 The following provides a short overview of our documentation structure:
