@@ -24,6 +24,8 @@
 
 [**API Reference**](https://github.com/kwizapp/kwiz/wiki/API-Reference)
 
+- [Nest API](https://github.com/kwizapp/kwiz/wiki/API-Reference)
+
 [**Contributions**](https://github.com/kwizapp/kwiz/wiki/Contributions)
 
 [**Further Resources**](https://github.com/kwizapp/kwiz/wiki/Further-Resources)
