@@ -1,3 +1,5 @@
+**TODO:** roli: add time stuff
+
 # V2.0.0
 
 **TODO**: add timespan of work (weeks)
