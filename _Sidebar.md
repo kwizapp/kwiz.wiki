@@ -24,7 +24,7 @@
 
 [**Reference**](https://github.com/kwizapp/kwiz/wiki/Reference)
 
-- [Styleguide: Ionic App](https://github.com/kwizapp/kwiz/wiki/Styleguide:-Ionic-App)
+- [Components: Ionic App](https://github.com/kwizapp/kwiz/wiki/Components:-Ionic-App)
 - [API: Nest API](https://github.com/kwizapp/kwiz/wiki/API-Reference:-Nest-API)
 - [API: Metadata Service](https://github.com/kwizapp/kwiz/wiki/API-Reference:-Metadata-Service)
 - [API: Poster Service](https://github.com/kwizapp/kwiz/wiki/API-Reference:-Poster-Service)
