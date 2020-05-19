@@ -2,7 +2,7 @@
 
 ## Description
 
-The frontend of our application.
+the frontend of our application.
 
 ## Technologies
 
