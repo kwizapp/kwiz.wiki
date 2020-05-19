@@ -4,6 +4,7 @@
   - [ ] e.g., styleguidist for `ionic-app`
   - [ ] Typescript -> JSDoc class header comments
   - [ ] add example code block
+  - [ ] mention that we use templates for issues / PRs etc to show that we always require tests, docu etc
 
 ## Linting
 
