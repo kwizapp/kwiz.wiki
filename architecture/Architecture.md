@@ -1,4 +1,4 @@
-**TODO:** add paragraph about micro service architecture etc/
+**TODO:** add paragraph about micro service architecture and benefits etc.
 
 ![Kwiz Architecture](architecture/Architecture.png)
 
