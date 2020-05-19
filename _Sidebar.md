@@ -4,6 +4,7 @@
 
 - [Datasets](https://github.com/kwizapp/kwiz/wiki/Datasets)
 - [Roadmap](https://github.com/kwizapp/kwiz/wiki/Roadmap)
+- [Design](https://github.com/kwizapp/kwiz/wiki/Design)
 
 [**Architecture**](https://github.com/kwizapp/kwiz/wiki/Architecture)
 
@@ -14,7 +15,6 @@
 
 [**Development**](https://github.com/kwizapp/kwiz/wiki/Development)
 
-- [Design](https://github.com/kwizapp/kwiz/wiki/Design)
 - [Code Quality](https://github.com/kwizapp/kwiz/wiki/Code-Quality)
 - [Continuous Integration](https://github.com/kwizapp/kwiz/wiki/Continuous-Integration)
 - [Deployment](https://github.com/kwizapp/kwiz/wiki/Deployment)
