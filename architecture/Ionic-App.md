@@ -1,5 +1,7 @@
 ![Ionic App](architecture/Ionic-App.png)
 
+## Description
+
 **TOOD**
 - [ ] what does this service do?
 - [ ] how does it handle scaling etc?
