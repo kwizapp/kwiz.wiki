@@ -1,5 +1,7 @@
 # V2.0.0
 
+**TODO**: add timespan of work (weeks)
+
 While we have finished an initial `v1.0.0` of `Kwiz`, there are many ideas left to be implemented. We have added ideas for future work to a `v2.0.0` milestone and dedicate this space to shortly introduce the most prominent ones.
 
 **Related Movies**
@@ -33,10 +35,14 @@ Such question types could allow for guessing...
 
 
 # V1.0.0
+**TODO**: add timespan of work (weeks)
+
 **TODO**
 - [ ] mention issues/features
 
+
 # MVP
+**TODO**: add timespan of work (weeks)
 
 **TODO**
 - [ ] add bullet points from presentation
