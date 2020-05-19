@@ -6,3 +6,11 @@ Datasets and APIs provide the backbone for the functionality of our application.
 Each of the data sources used in `Kwiz` is managed by a separate microservice. More specifically, the `metadata-service` returns metadata for a given movie whereas the `poster-service` returns a movie poster for a given IMDb ID.
 
 More information on the structure of our microservices can be found in the [Architecture](Architecture) section of the wiki.
+
+### Why we discarded one dataset
+
+Initially, the plan was to use the dataset **movielens-20m-posters-for-machine-learning**.
+
+https://www.kaggle.com/ghrzarea/movielens-20m-posters-for-machine-learning
+
+But after realizing that this dataset yields very low fidelity links to posters and does not provide a mapping of imdb-ids to poster, we decided to drop this dataset and opt for an API instead.
