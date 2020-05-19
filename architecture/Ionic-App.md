@@ -1,5 +1,15 @@
 ![Ionic App](architecture/Ionic-App.png)
 
+## Description
+
+the frontend of our application.
+
+## Technologies
+
+* [**ReactJS**](https://reactjs.org/) - A JavaScript library for building user interfaces
+* [**Typescript**](https://www.typescriptlang.org/) - TypeScript is a typed superset of JavaScript that compiles to plain JavaScript.
+* [**Ionic Framework**](https://ionicframework.com/) - open source UI toolkit for building performant, high-quality mobile and desktop apps using web technologies
+
 **TOOD**
 - [ ] what does this service do?
 - [ ] how does it handle scaling etc?
