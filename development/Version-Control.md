@@ -1,5 +1,7 @@
 > Also, we need to understand how you organized the versioning of your code. One suggestion is to extract the git branching graph and put some description on the model for branching you used, if any.
 
+> Finally, report on the use of pull requests your were asked to use. We need to understand how you took advantage of them.
+
 **TODO:** mention that we use tags to freeze the state of the app
 
 We use Git to collaboratively work on the same code base and manage different releases of our code. GitHub is, among other things, used as a remote repository and to create an organization and structure for the different repositories of our application.
