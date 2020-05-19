@@ -2,6 +2,8 @@
 **TODO**
 - [ ] how we documented the source code
   - [ ] e.g., styleguidist for `ionic-app`
+  - [ ] Typescript -> JSDoc class header comments
+  - [ ] add example code block
 
 ## Linting
 
