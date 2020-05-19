@@ -33,11 +33,12 @@ Such question types could allow for guessing...
 
 
 # V1.0.0
+**TODO**
 - [ ] mention issues/features
 
 # MVP
 
-**TODOs**
+**TODO**
 - [ ] add bullet points from presentation
 
 
