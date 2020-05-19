@@ -5,7 +5,7 @@
 
 [**Code Quality**](https://github.com/kwizapp/kwiz/wiki/Code-Quality)
 
-> Introduces our project and the datasets we have used to develop it, as well as the issues we still have on our roadmap.
+> Shows how we ensure a high level of code quality using linters, static analysis and more.
 
 ## Requirements
 
