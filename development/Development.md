@@ -1,3 +1,7 @@
+**TODO**
+
+- [ ] short overview of all subpages --> see wiki/Home for example 
+
 ## Requirements
 
 As the entire `Kwiz` stack is built on top of NodeJS, you need only a few tools to start developing:
