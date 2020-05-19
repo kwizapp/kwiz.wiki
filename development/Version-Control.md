@@ -28,18 +28,3 @@ In addition to all of the above:
 
 - PR must be approved by at least two reviewers
 - code owners must approve any changes to files that they own (if defined)
-
-## Repository Structure
-
-We use separate repositories for the different microservices and combine them, alongside several auxiliary repositories, in an umbrella repository that is used for documentation, project planning, and files that need to be shared across all services (e.g., `docker-compose.yml`).
-
-The structure of the umbrella repository can be broken down as follows:
-
-- `ionic-app` contains the sources for the application frontend
-- `kwiz-dotfiles` contains shared rulesets that make sure formatting and linting are consistent
-- `kwiz-utils` contains library code that is used in more than one service (DRY)
-- `kwizapp.github.io` contains the sources for <https://kwizapp.github.io>, our presentation deployment
-- `metadata-service` contains the sources for the service managing movie metadata
-- `nest-api` contains the sources for the GraphQL backend
-- `poster-service` contains the sources for the service managing OMDB API requests
-- `wiki` contains the documentation sources (the ones you are reading) in a `.md` format
