@@ -1,5 +1,9 @@
 All our micro-services are continuously deployed to Heroku.
 
+**TODOs**:
+
+- [ ] explain the different types of deployments (gh pages, heroku prod/staging)
+
 **Note:** only changes (PRs) to the main branches of the projects will trigger a deployment (either `dev` or `master`).
 
 [metadata-service](https://kwiz-metadata-service.herokuapp.com/)
