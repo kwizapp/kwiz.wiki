@@ -9,7 +9,8 @@ We use the testing framework [Jest](https://jestjs.io/) for both unit and e2e te
 Below are two examples of e2e tests testing the (i) REST API of the `metadata-service` and (ii) GraphQL API of the `nest-api`:
 
 ```js
-it('fetches a list of random movies filtered to be different from a given movie', async () => {
+it('fetches a list of random movies filtered to be different from a given movie',
+    async () => {
   const response = await request(micro(server)).get('/?numMovies=3&differentFrom=tt0076759')
   expect(response.statusCode).toEqual(200)
   expect(response.body.length).toEqual(3)
@@ -25,14 +26,17 @@ it('fetches a list of random movies filtered to be different from a given movie'
 ```
 
 ```js
-it('should return a specific movie with two random movies not released in the same year as the specified movie', () => {
+it('should return a specific movie with two random movies not released in the same
+    year as the specified movie', () => {
   return request(app.getHttpServer())
     .post('/graphql')
     .send({
       query: `{
         movie(imdbId: "tt2395427") {
           imdbId title releaseYear posterPath
-          randomMovies(num: 2, differentReleaseYear: true) {imdbId title releaseYear posterPath}
+          randomMovies(num: 2, differentReleaseYear: true) {
+            imdbId title releaseYear posterPath
+          }
         }
       }`,
     })
