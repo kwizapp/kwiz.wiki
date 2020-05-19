@@ -11,7 +11,8 @@ Below are two examples of e2e tests testing the (i) REST API of the `metadata-se
 ```js
 it('fetches a list of random movies filtered to be different from a given movie',
     async () => {
-  const response = await request(micro(server)).get('/?numMovies=3&differentFrom=tt0076759')
+  const response = await request(micro(server)).get('/?numMovies=3&
+    differentFrom=tt0076759')
   expect(response.statusCode).toEqual(200)
   expect(response.body.length).toEqual(3)
   response.body.forEach((movie) =>
