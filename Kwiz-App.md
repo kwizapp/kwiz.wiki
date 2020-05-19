@@ -16,22 +16,16 @@ We use separate repositories for the different microservices and combine them, a
 
 The structure of the umbrella repository can be broken down as follows:
 
-- `ionic-app` contains the sources for the application frontend
-- `kwiz-dotfiles` contains shared rulesets that make sure formatting and linting are consistent
-- `kwiz-utils` contains library code that is used in more than one service (DRY)
-- `kwizapp.github.io` contains the sources for <https://kwizapp.github.io>, our presentation deployment
-- `metadata-service` contains the sources for the service managing movie metadata
-- `nest-api` contains the sources for the GraphQL backend
-- `poster-service` contains the sources for the service managing OMDB API requests
-- `wiki` contains the documentation sources (the ones you are reading) in a `.md` format
-
-| service | maintainability |
-| ------- | --------------- |
-| ionic-app | [![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=kwizapp_ionic-app&metric=sqale_rating)](https://sonarcloud.io/dashboard?id=kwizapp_ionic-app) |
-| nest-api | [![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=kwizapp_nest-api&metric=sqale_rating)](https://sonarcloud.io/dashboard?id=kwizapp_nest-api) |
-| metadata-service | [![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=kwizapp_metadata-service&metric=sqale_rating)](https://sonarcloud.io/dashboard?id=kwizapp_metadata-service) |
-| poster-service | [![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=kwizapp_poster-service&metric=sqale_rating)](https://sonarcloud.io/dashboard?id=kwizapp_poster-service) |
-
+| repository                                                            | description                                                                       | quality                                                                                                                                                                                         |
+| --------------------------------------------------------------------- | --------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [**ionic-app**](https://github.com/kwizapp/ionic-app)                 | contains the sources for the application frontend                                 | [![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=kwizapp_ionic-app&metric=sqale_rating)](https://sonarcloud.io/dashboard?id=kwizapp_ionic-app)               |
+| [**nest-api**](https://github.com/kwizapp/nest-api)                   | contains the sources for the GraphQL backend                                      | [![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=kwizapp_nest-api&metric=sqale_rating)](https://sonarcloud.io/dashboard?id=kwizapp_nest-api)                 |
+| [**metadata-service**](https://github.com/kwizapp/metadata-service)   | contains the sources for the service managing movie metadata                      | [![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=kwizapp_metadata-service&metric=sqale_rating)](https://sonarcloud.io/dashboard?id=kwizapp_metadata-service) |
+| [**poster-service**](https://github.com/kwizapp/poster-service)       | contains the sources for the service managing OMDB API requests                   | [![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=kwizapp_poster-service&metric=sqale_rating)](https://sonarcloud.io/dashboard?id=kwizapp_poster-service)     |
+| [**kwiz-dotfiles**](https://github.com/kwizapp/kwiz-dotfiles)         | contains shared rulesets that make sure formatting and linting are consistent     |                                                                                                                                                                                                 |
+| [**kwiz-utils**](https://github.com/kwizapp/kwiz-utils)               | contains library code that is used in more than one service (DRY)                 |                                                                                                                                                                                                 |
+| [**kwizapp.github.io**](https://github.com/kwizapp/kwizapp.github.io) | contains the sources for <https://kwizapp.github.io>, our presentation deployment |                                                                                                                                                                                                 |
+| [**wiki**](https://github.com/kwizapp/kwiz/wiki)                      | contains the documentation sources (the ones you are reading) in a `.md` format   |                                                                                                                                                                                                 |
 
 ## What you can find here
 
