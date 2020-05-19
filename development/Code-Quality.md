@@ -1,3 +1,8 @@
+## Code Documentation
+**TODO**
+- [ ] how we documented the source code
+  - [ ] e.g., styleguidist for `ionic-app`
+
 ## Linting
 
 We apply appropriate ESLint rules across our projects...
