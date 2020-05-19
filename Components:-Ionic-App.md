@@ -8,6 +8,8 @@ The source code is divided into **Pages** and **Components**, this was a design 
 
 ### Documentation
 
-We create documentation for all the react component right from the source code. For this, we use [styleguidist](https://github.com/styleguidist/react-styleguidist) to generate a static documentation page. 
+We create documentation for all the react component right from the source code. For this, we use [styleguidist](https://github.com/styleguidist/react-styleguidist) to generate a static documentation page. E.g., for the `AnswerCard.tsx` component:
+
+![image](https://user-images.githubusercontent.com/22471485/82348228-dacc9080-99f8-11ea-8895-102b64930db7.png)
 
 The documentation is published here: https://kwizapp.github.io/ionic-app/
