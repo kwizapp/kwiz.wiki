@@ -1,21 +1,13 @@
 ![Ionic App](architecture/Ionic-App.png)
 
-## Description
+The **Ionic Frontend** is responsible for providing the user with the interface for our application. The Frontend is built using modern web technologies such as the [**ReactJS**](https://reactjs.org/) library and [**Typescript**]. Furthermore, we leverage the [**Ionic Framework**](https://ionicframework.com/), which is an
 
-the frontend of our application.
+> open source UI toolkit for building performant, high-quality mobile and desktop apps using web technologies. Ionic is the only mobile app stack that enables web developers to build apps for all major app stores and the mobile web from a single codebase.
 
-## Technologies
+The main idea behind the Ionic Framework is providing a reliable way to distribute software onto all major platforms by only writing code once, which is by itself aleady a major selling points. Moreover, the Ionic Framework already provides a lot of UI React Components which look and feel great. This allows for fast prototyping and provides great DX.
 
-* [**ReactJS**](https://reactjs.org/) - A JavaScript library for building user interfaces
-* [**Typescript**](https://www.typescriptlang.org/) - TypeScript is a typed superset of JavaScript that compiles to plain JavaScript.
-* [**Ionic Framework**](https://ionicframework.com/) - open source UI toolkit for building performant, high-quality mobile and desktop apps using web technologies
+The current codebase is designed to target mobile views, meaning small screens or mobile phones. 
 
-**TOOD**
-- [ ] what does this service do?
-- [ ] how does it handle scaling etc?
-- [ ] why this technology? why is it good for the use case?
+The 
+**TODO**
 - [ ] (in project README) add short desrciption of how to understand the code/repository structure -> (e.g., components/pages/services/util ....)
-
-> Ionic enables web developers to ship apps to the app stores and as a PWA with a single shared code base. With Ionic’s Adaptive Styling, your app looks and feels at home on every platform and device. 
-
-<https://ionicframework.com>
