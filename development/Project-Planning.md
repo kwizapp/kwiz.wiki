@@ -2,12 +2,14 @@
 
 **TODOs:**
 - [ ] introdution paragraph with general process
+  - [ ] no sprints/scrum, but predefined milestones
   - [ ] issue distribution as group
   - [ ] weekly meetings
   - [ ] pick issue from backlog
   - [ ] most PRs are connected to an issue/story -> setup/small fixed directly in PR
   
 - [ ] story of a feature (how it traverses the board)
+  - [ ] PR with reviewer comment -> request for changes etc.
   - [ ] screenshot of kanban boards -> story of a feature
 
 ![kwiz-kanban-board](https://user-images.githubusercontent.com/22471485/76835353-33cc4c80-682f-11ea-823e-52d65b53799b.png)
