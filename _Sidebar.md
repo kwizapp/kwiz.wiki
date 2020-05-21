@@ -1,4 +1,4 @@
-[**Kwiz App**](https://github.com/kwizapp/kwiz/wiki)
+[**Kwiz**](https://github.com/kwizapp/kwiz/wiki/Home)
 
 - [Data Sources](https://github.com/kwizapp/kwiz/wiki/Data-Sources)
 - [Roadmap-Changelog](https://github.com/kwizapp/kwiz/wiki/Roadmap-Changelog)
@@ -27,7 +27,7 @@
 
 [**Reference**](https://github.com/kwizapp/kwiz/wiki/Reference)
 
-- [Components: Ionic App](https://github.com/kwizapp/kwiz/wiki/Components:-Ionic-App)
-- [API: Nest API](https://github.com/kwizapp/kwiz/wiki/API-Reference:-Nest-API)
-- [API: Metadata Service](https://github.com/kwizapp/kwiz/wiki/API-Reference:-Metadata-Service)
-- [API: Poster Service](https://github.com/kwizapp/kwiz/wiki/API-Reference:-Poster-Service)
+- [Components: Ionic App](https://github.com/kwizapp/kwiz/wiki/Components-Ionic-App)
+- [API: Nest API](https://github.com/kwizapp/kwiz/wiki/API-Reference-Nest-API)
+- [API: Metadata Service](https://github.com/kwizapp/kwiz/wiki/API-Reference-Metadata-Service)
+- [API: Poster Service](https://github.com/kwizapp/kwiz/wiki/API-Reference-Poster-Service)
