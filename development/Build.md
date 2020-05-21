@@ -3,7 +3,7 @@ After linting and formatting checks and all tests have successfully completed, t
 Across all of our services, the following points have played a crucial role during development of our Docker build procedures:
 
 1. Use a secure and compact base for the Docker image
-2. Inject the least amount of files and dependencies to keep images small
+2. Inject the least amount of files and dependencies
 3. Exploit layers/caching to improve build efficiency
 4. Do not expose any secrets that are needed for the build process
 
@@ -48,9 +48,9 @@ CMD "/serve.sh"
 
 As we want to keep our Docker images small, secure, and free of potentially exploitable or unnecessary dependencies, we decided to use the [Alpine Linux](https://alpinelinux.org/) distribution as a base for our images. Alpine is optimized for simplicity and incorporates advanced security features, reducing the overall attack surface and image size of our build artifacts.
 
-## 2. Inject the least amount of files and dependencies to keep images small
+## 2. Inject the least amount of files and dependencies
 
-To ensure that we only inject what is absolutely necessary into our Docker images, we apply `Multi-Stage Builds` across all of our services. This approach allows us to include build dependencies in the first stage, but to then only copy what is needed into the second stage (e.g., compiled sources).
+To ensure that we only inject what is absolutely necessary into our Docker images, we apply `Multi-Stage Builds` across all of our services. This approach allows us to include build dependencies in the first stage, but to then only copy what is needed into the second stage (e.g., compiled sources). The resulting images are smaller and more secure than images that contain all of the development dependencies and auxiliary files of an application.
 
 ## 3. Exploit layers/caching to improve build efficiency
 
