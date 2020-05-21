@@ -2,7 +2,7 @@
 
 ### High-Level Workflow
 * we used a Kanban board to track stories/tasks/bugs as GitHub issues
-* issues/features were worked on in a separate feature-branch
+* issueswere worked on in a separate feature-branch
 * every merge needed a Pull Request and at least 1 review (2 from `master` into `dev`)
 
 
