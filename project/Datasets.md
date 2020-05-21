@@ -22,6 +22,6 @@ This API currently provides over 280,000 movie posters. It is a RESTful web serv
 
 > as published on [Kaggle](https://www.kaggle.com/ghrzarea/movielens-20m-posters-for-machine-learning)
 
-![Movies Dataset](project/dataset.png)
+![Movies Dataset](project/dataset-old.png)
 
 Initially, the plan was to use this dataset to provide the movie posters. But after realizing that this dataset yields very low fidelity links to posters and does not provide a mapping of imdb-ids to poster, we decided to drop this dataset and opt for an API instead.
