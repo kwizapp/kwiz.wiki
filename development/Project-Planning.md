@@ -55,6 +55,8 @@ In a next step, the GitHub Project was initialized with a Github Kanban Board. T
 
 Each user story has the same structure and includes multiple acceptance criteria. We enforced the structure by creating a [Github Issue Template](https://github.com/kwizapp/.github/blob/master/.github/ISSUE_TEMPLATE/user-story.md).
 
+**TODO:** create issue from user stories and put in backlog... then everyon could pick the issue they want to work on
+
 ## Development Workflow
 
   - [ ] pick issue from backlog
