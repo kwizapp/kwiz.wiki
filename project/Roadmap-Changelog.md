@@ -1,4 +1,6 @@
-**TODO:** roli: add time stuff
+> Please, report a timeline that gives an overview of the development. You can use a Gantt chart, for instance.
+
+**TODO:** add simple time-plan illustration with key milestones etc.
 
 # V2.0.0
 
