@@ -18,11 +18,13 @@ Once the development started, the following methodology was applied:
 
 For this project we decided against using pre-defined sprints but to work in larger time spans - Milestones:
 
-**MVP** - (until 03.04.2020) - minimum viable product
+**MVP** - minimum viable product
 
-**v1.0.0** - (until 25.05.2020) - stable version with all planned features for version 1.0.0
+**v1.0.0** - stable version with all planned features for version 1.0.0
 
-**v2.0.0** - (no specified date) - additional features
+**v2.0.0** - additional features
+
+detailed descriptions of the features in each milestone can be found [here](https://github.com/kwizapp/kwiz/wiki/Roadmap-Changelog)
 
 ### Project Planning
 
