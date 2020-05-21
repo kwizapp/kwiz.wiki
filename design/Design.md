@@ -8,6 +8,6 @@ From the beginning we were following these principles:
 
 ![Initial mockups](design/DesignBefore.png)
 
-## Current Application State
+## Current Design
 
 ![Initial mockups](design/DesignAfter.png)
