@@ -11,3 +11,10 @@ Applying a microservice architecture allows us to profit in several areas:
 - **Modularity:** Each service has one job and is isolated from the others, making development and testing easier
 - **Scalablity:** Each service runs, and can be scaled, independent of the others
 - **Development:** As the services are independent, the team can work in parallel and with distributed responsibilities
+
+| Topic                                                                                   | Description                                                                      |
+| --------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
+| [**Ionic App**](https://github.com/kwizapp/kwiz/wiki/Ionic-App)           | Describes the frontend of _Kwiz_, the Ionic App. |
+| [**Nest API**](https://github.com/kwizapp/kwiz/wiki/Nest-API)             | Describes the main API of _Kwiz_, the Nest API.   |
+| [**Metadata Service**](https://github.com/kwizapp/kwiz/wiki/Metadata-Service) | Describes one of the data sources for _Kwiz_. |
+| [**Poster Service**](https://github.com/kwizapp/kwiz/wiki/Poster-Service) | Describes one of the data sources for _Kwiz_. |
