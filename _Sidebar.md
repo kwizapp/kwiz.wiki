@@ -27,5 +27,3 @@
 - [API: Nest API](https://github.com/kwizapp/kwiz/wiki/API-Reference:-Nest-API)
 - [API: Metadata Service](https://github.com/kwizapp/kwiz/wiki/API-Reference:-Metadata-Service)
 - [API: Poster Service](https://github.com/kwizapp/kwiz/wiki/API-Reference:-Poster-Service)
-
-[**Contributions**](https://github.com/kwizapp/kwiz/wiki/Contributions)
