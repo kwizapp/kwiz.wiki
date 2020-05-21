@@ -1,1 +1,1 @@
-Describe build step of CI pipeline
+After the CI Pipeline passed the linting and formatting checks and all tests have been executed successfully, the docker docker images are built and pushed to docker hub.
