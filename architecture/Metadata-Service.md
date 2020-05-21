@@ -1,15 +1,17 @@
-**TOOD**
-- [ ] what does this service do?
-- [ ] how does it handle scaling etc?
-- [ ] why this technology? why is it good for the use case?
-- [ ] (in project README) add short desrciption of how to understand the code/repository structure -> (e.g., components/pages/services/util ....)
+TODO: add basic repo structure overview in REPO
 
 ![Metadata Service](architecture/Metadata-Service.png)
 
+The **Metadata Service** provides an API for movie metadata, such as the movie's title, revenue, release date etc.
+
+It is built using [**micro**](https://github.com/zeit/micro), a library specific for asynchronous HTTP microservices. It is highly performant, simple to deploy and very lightweight.
+
 > Micro — Asynchronous HTTP microservices
 
-<https://github.com/zeit/micro>
+### Database
 
-## Data Preprocessing
+The **Metadata Service** is stateless, meaning that it does not store any particular state and can therefore be scaled easily should it be necessary. The data the API provides is stored in a a [Postgres](https://www.postgresql.org/) Database, which we are currently hosting on [Heroku](https://www.heroku.com/postgres).
 
-- Initial data cleanup and hydration of the databases are performed with Python for its ease-of-use.
+### Data Hydration
+
+To hydrate the database, we wrote a custom Python script that handles data cleaning, preprocessing and hydrating the database with movie data.
