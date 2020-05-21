@@ -1,6 +1,17 @@
 All micro-services are automatically deployed to Heroku as a last step of the continous integration pipeline. A new deployment will be triggered every time a pull request to one of the two main branches is made (either to `dev` or `master`).
 
-There are two different types of deployments:
+## Deployment Steps
+
+Each deployment consists of the following steps:
+
+- Pulling the latest docker image from Docker Hub
+- Build the docker image
+- Push the docker image to Heroku
+- Release the new version on Heroku
+
+## Deployment Types
+
+Further there are two different types of deployments:
 
 **Staging Deployments**
 
