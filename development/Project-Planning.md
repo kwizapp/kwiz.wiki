@@ -61,7 +61,7 @@ Each user story has the same structure and includes multiple acceptance criteria
 
 Once the development started, the following methodology was applied:
 
-![Workflow](development/workflow.png)
+![Workflow](development/workflow-sketch.png)
 
 ## Example Workflow
 
