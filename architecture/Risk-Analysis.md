@@ -6,4 +6,8 @@
 >
 > Using these technologies incurs a level of risk in that we cannot definitively assess how much time will be spent on learning them and what features can or cannot be implemented using them. However, preliminary evaluation has shown that Ionic is very similar to normal React applications (besides its different build process)., and that Nest.js is structurally similar to well-known MVC frameworks like Java Spring. Therefore, our assessment is that it is well worth learning these new technologies to broaden our knowledge, even though there is a risk of additional time investment.
 >
-> Team Kwiz, March 2020
+> _Team Kwiz, March 2020_
+
+Given that we chose to use a few new technologies, our initial assessment (as seen in the quote above) was quite optimistic. Now that we are about to conclude our project, we can say that we have mostly made good choices regarding technologies and processes. We would probably replace our frontend framework with `React Native` if we were to start over, as the `Ionic framework`, even though it is just web technologies, caused us a lot of frustration. While none of us has much experience with `React Native`, using it would probably result in a much more interesting and enjoyable development experience (but not necessarily in a "better" product).
+
+For the remainder of our initial decisions, we have found that we would still approach them in the same way: our backend has been quite interesting to develop and the MVC approach gave the code a structure that is often missing in `Node.js` projects. Furthermore, the microservices have been very easy to develop and have caused almost no overhead due to the simplicity of the `micro` framework. We were able to get the microservices working very early on, which we attribute at least partly to our choice of technologies.
