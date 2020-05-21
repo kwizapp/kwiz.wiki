@@ -1,15 +1,29 @@
-All our micro-services are continuously deployed to Heroku. The deployment is the last step of the continuous integration pipeline.
+All micro-services are automatically deployed to Heroku as a last step of the continous integration pipeline. A new deployment will be triggered every time a pull request to one of the two main branches is made (either to `dev` or `master`).
 
-**TODOs**:
+There are two different types of deployments:
 
-- [ ] explain the different types of deployments (gh pages, heroku prod/staging)
+**Staging Deployments**
 
-**Note:** only changes (PRs) to the main branches of the projects will trigger a deployment (either `dev` or `master`).
+PRs to the `dev` branch trigger a staging deployment to the following heroku applications:
 
-[metadata-service](https://kwiz-metadata-service.herokuapp.com/)
+| Service            | URL                                                |
+| ------------------ | -------------------------------------------------- |
+| `metadata-service` | https://kwiz-metadata-service-stage.herokuapp.com  |
+| `poster-service`   | https://kwiz-poster-service-stage.herokuapp.com    |
+| `nest-api`         | https://kwiz-nest-api-stage.herokuapp.com/graphql  |
+| `ionic-app`        | https://kwiz-ionic-app-stage.herokuapp.com         |
 
-[poster-service](https://kwiz-poster-service.herokuapp.com/)
+**Production Deployments**
 
-[nest-api](https://kwiz-nest-api.herokuapp.com/graphql)
+PRs to the `master` branch trigger a staging deployment to the following heroku applications:
 
-[ionic-app](https://kwiz-ionic-app.herokuapp.com)
+| Service            | URL                                         |
+| ------------------ | ------------------------------------------- |
+| `metadata-service` | https://kwiz-metadata-service.herokuapp.com |
+| `poster-service`   | https://kwiz-poster-service.herokuapp.com   |
+| `nest-api`         | https://kwiz-nest-api.herokuapp.com/graphql |
+| `ionic-app`        | https://kwiz-ionic-app.herokuapp.com        |
+
+The production application is also available on https://kwizapp.github.io to demo the mobile app.
+
+_Note that [heroku dynos go to sleep after one hour of inactivity](https://blog.heroku.com/app_sleeping_on_heroku) and need some time to wake up after the first request._
