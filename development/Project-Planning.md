@@ -57,7 +57,9 @@ Each user story has the same structure and includes multiple acceptance criteria
 
 #### Issues and Tasks
 
-Before implementing any feature, issues regarding the feature needed to be created. For this, the user stories were split up into more fine-grained tasks which we tracked as Issues on our board. The issues also followed a predefined structure as specified in our organization wide [Github Issue Template](https://github.com/kwizapp/.github/blob/master/.github/ISSUE_TEMPLATE/general.md).
+Before implementing any feature, issues regarding the feature needed to be created. For this, the user stories were split up into more fine-grained tasks which we tracked as Issues on our board. The issues also followed a predefined structure as specified in our organization wide [Github Issue Template](https://github.com/kwizapp/.github/blob/master/.github/ISSUE_TEMPLATE/general.md). Whenever there was a story that belonged to the issue, we added a reference to the original story in the issue description.
+
+![image](https://user-images.githubusercontent.com/22471485/82552765-05d2f380-9b63-11ea-99fc-e4d5a84a1f33.png)
 
 In a final step, the issue was labeled and added to the project board. From there, any of the team members could assign the issue to himself and start working on it.
 
