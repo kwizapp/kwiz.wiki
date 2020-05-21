@@ -1,7 +1,5 @@
 > We need to understand how you, as a group, scheduled the tasks for your project. Since you were asked to use an adapted Scrum methodology, we need to understand what you did exactly. You can attach screenshots of the Scrum/Kanban boards you used. It is important that you let us know the process you applied. Please, report a timeline that gives an overview of the development. You can use a Gantt chart, for instance.
 
-## Workflow
-
 **High Level**
 
 - we used a [GitHub Kanban Board](https://github.com/orgs/kwizapp/projects/1) board to track stories/tasks/bugs as GitHub issues
@@ -30,7 +28,7 @@ For this project we decided against using predifined sprints but to work in larg
 - Roland Schlaefli
 - Nik Zaugg
 
-**Initial Project Planning**
+#### Initial Project Planning
 
 At the beginning of the project the following steps were taken to plan the work to be done:
 
@@ -38,7 +36,7 @@ At the beginning of the project the following steps were taken to plan the work 
 - create mockups screens in [Figma](https://www.figma.com/)
 - decide which technologies we want to use
 
-**User Stories and Issues**
+#### User Stories and Issues
 
 In a next step, the GitHub Project was initialized with a Github Kanban Board. This step also involved having a meeting and writing User Stories, Issues and decide on the priority of each feature. In the end, we added the following user stories to the **User Stories** column.
 
@@ -57,7 +55,7 @@ In a next step, the GitHub Project was initialized with a Github Kanban Board. T
 
 Each user story has the same structure and includes multiple acceptance criteria. We enforced the structure by creating a [Github Issue Template](https://github.com/kwizapp/.github/blob/master/.github/ISSUE_TEMPLATE/user-story.md).
 
-**Development Workflow**
+## Development Workflow
 
 Once the development started, the following methodology was applied:
 
