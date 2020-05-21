@@ -1,7 +1,7 @@
 > We need to understand how you, as a group, scheduled the tasks for your project. Since you were asked to use an adapted Scrum methodology, we need to understand what you did exactly. You can attach screenshots of the Scrum/Kanban boards you used. It is important that you let us know the process you applied. Please, report a timeline that gives an overview of the development. You can use a Gantt chart, for instance.
 
 ### High-Level Workflow
-* we used a Kanban board to track the issues
+* we used a Kanban board to track stories/tasks/bugs as GitHub issues
 * issues/features were worked on in a separate feature-branch
 * every merge needed a Pull Request and at least 1 review (2 from `master` into `dev`)
 
