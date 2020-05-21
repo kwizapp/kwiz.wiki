@@ -1,12 +1,10 @@
+We use [GitHub Actions](https://github.com/features/actions) to automate our workflow and build a continuous integration (CI) pipeline.
+
 ![CI Pipeline](development/ci-pipeline.png)
 
-We use [GitHub Actions](https://github.com/features/actions) to automate our workflow and build a continuous integration (CI) pipeline. The main tools we use in our pipeline are:
+After adding changes to the source code and checking them into [Git](https://git-scm.com/), the commits are pushed to GitHub. As soon as a pull request is opened the GitHub Action is triggered and the whole CI pipeline starts (only on PRs mergin to the `dev` or `master` branch). First, quality checks are run, such as linting ([ESLint](https://eslint.org/)) and formatting ([Prettier](https://prettier.io/)) and using Sonarcloud to run different checks on the code ([Sonarcloud](https://sonarcloud.io)). Then, all tests are run and the docker image gets built and pushed to [Docker Hub](https://hub.docker.com/). Finally, the application is released on [Heroku](https://www.heroku.com/). Every step is is only started if the previous one has succeeded.
 
-- [Docker Hub](https://hub.docker.com/) to release the docker images
-- [Heroku](https://www.heroku.com/) to deploy the services and run the docker containers
-- [Sonarcloud](https://sonarcloud.io) to ensure the code quality
-
-The following table gives a brief overview of the steps involved in the CI pipeline. 
+The following table gives a brief overview of the steps involved in the CI pipeline. Read the respective sections to get detailed information about each step.
 
 | Topic                                                                 | Description                                                                               |
 | --------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
