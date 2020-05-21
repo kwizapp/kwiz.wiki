@@ -1,5 +1,3 @@
-> Please, report a timeline that gives an overview of the development. You can use a Gantt chart, for instance.
-
 **High Level**
 
 - we use a [GitHub Kanban Board](https://github.com/orgs/kwizapp/projects/1) board to track stories/tasks/bugs as GitHub issues. Every implementation task and user story is formulated as a Github Issue that can be referred to from a PR when making changes anywhere in the code base.
