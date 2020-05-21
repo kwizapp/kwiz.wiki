@@ -16,7 +16,7 @@ We use separate repositories for the different microservices and combine them, a
 
 The structure of the umbrella repository can be broken down as follows:
 
-| repository                                                            | description                                                                       | quality                                                                                                                                                                                         |
+| Repository                                                            | Description                                                                       | Quality                                                                                                                                                                                         |
 | --------------------------------------------------------------------- | --------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [**ionic-app**](https://github.com/kwizapp/ionic-app)                 | contains the sources for the application frontend                                 | [![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=kwizapp_ionic-app&metric=sqale_rating)](https://sonarcloud.io/dashboard?id=kwizapp_ionic-app)               |
 | [**nest-api**](https://github.com/kwizapp/nest-api)                   | contains the sources for the GraphQL backend                                      | [![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=kwizapp_nest-api&metric=sqale_rating)](https://sonarcloud.io/dashboard?id=kwizapp_nest-api)                 |
@@ -31,28 +31,13 @@ The structure of the umbrella repository can be broken down as follows:
 
 The following provides a short overview of our documentation structure:
 
-- **!TODO!** add links to sections
+| Topic                                                                           | Description                                                                                                                                                                                                                                    |
+| ------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [**Project Overview**](https://github.com/kwizapp/kwiz/wiki)                    | Introduces our project and the datasets we have used to develop it, as well as the issues we still have on our roadmap.                                                                                                                        |
+| [**Architecture**](https://github.com/kwizapp/kwiz/wiki/Architecture)           | Describes the architecture of our microservice application and how we integrate everything into a single service.                                                                                                                              |
+| [**Development**](https://github.com/kwizapp/kwiz/wiki/Development)             | Introduces and motivates the development and devops practices (as taught in the course) that we have applied to our project by means of automated systems, tooling, and workflows.                                                             |
+| [**Reference**](https://github.com/kwizapp/kwiz/wiki/Reference)                 | Provides an overview of all the APIs that we have developed for the purposes of our application.                                                                                                                                               |
+| [**Contributions**](https://github.com/kwizapp/kwiz/wiki/Contributions)         | Introduces the guidelines that we have developed and tried to follow while collaborating on the Kwiz project. These are also the guidelines that we would suggest any further contributors follow, if this were an active open source project. |
+| [**Further Resources**](https://github.com/kwizapp/kwiz/wiki/Further-Resources) | Lists some important auxiliary resources (e.g., the course website).                                                                                                                                                                           |
 
-**Project Overview**
 
-> Introduces our project and the datasets we have used to develop it, as well as the issues we still have on our roadmap.
-
-**Architecture**
-
-> Describes the architecture of our microservice application and how we integrate everything into a single service.
-
-**Development**
-
-> Introduces and motivates the development and devops practices (as taught in the course) that we have applied to our project by means of automated systems, tooling, and workflows.
-
-**API Reference**
-
-> Provides an overview of all the APIs that we have developed for the purposes of our application.
-
-**Contributions**
-
-> Introduces the guidelines that we have developed and tried to follow while collaborating on the Kwiz project. These are also the guidelines that we would suggest any further contributors follow, if this were an active open source project.
-
-**Further Resources**
-
-> Lists some important auxiliary resources (e.g., the course website).
