@@ -13,13 +13,15 @@
 
 [**Development**](https://github.com/kwizapp/kwiz/wiki/Development)
 
-- [Code Quality](https://github.com/kwizapp/kwiz/wiki/Code-Quality)
-- [Continuous Integration](https://github.com/kwizapp/kwiz/wiki/Continuous-Integration)
-- [Testing](https://github.com/kwizapp/kwiz/wiki/Testing)
-- [Deployment](https://github.com/kwizapp/kwiz/wiki/Deployment)
-- [Dependency Management](https://github.com/kwizapp/kwiz/wiki/Dependency-Management)
 - [Project Planning](https://github.com/kwizapp/kwiz/wiki/Project-Planning)
 - [Version Control](https://github.com/kwizapp/kwiz/wiki/Version-Control)
+- [Dependency Management](https://github.com/kwizapp/kwiz/wiki/Dependency-Management)
+
+[**Continuous Integration**](https://github.com/kwizapp/kwiz/wiki/Continuous-Integration)
+
+- [Code Quality](https://github.com/kwizapp/kwiz/wiki/Code-Quality)
+- [Testing](https://github.com/kwizapp/kwiz/wiki/Testing)
+- [Deployment](https://github.com/kwizapp/kwiz/wiki/Deployment)
 
 [**Reference**](https://github.com/kwizapp/kwiz/wiki/Reference)
 
