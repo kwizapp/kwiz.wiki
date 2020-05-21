@@ -57,6 +57,9 @@ Each user story has the same structure and includes multiple acceptance criteria
 
 ## Development Workflow
 
+  - [ ] pick issue from backlog
+  - [ ] most PRs are connected to an issue/story -> setup/small fixed directly in PR
+
 Once the development started, the following methodology was applied:
 
 ![Workflow](development/workflow-sketch.png)
@@ -70,8 +73,7 @@ Once the development started, the following methodology was applied:
   - [ ] no sprints/scrum, but predefined milestones
   - [ ] issue distribution as group
   - [ ] weekly meetings
-  - [ ] pick issue from backlog
-  - [ ] most PRs are connected to an issue/story -> setup/small fixed directly in PR
+
 
 - [ ] story of a feature (how it traverses the board)
   - [ ] PR with reviewer comment -> request for changes etc.
