@@ -5,7 +5,7 @@ Datasets and APIs provide the backbone for the functionality of our application.
 
 Each of the data sources used in `Kwiz` is managed by a separate microservice. More specifically, the `metadata-service` returns metadata for a given movie whereas the `poster-service` returns a movie poster for a given IMDb ID.
 
-More information on the structure of our microservices can be found in the [Architecture](Architecture) section of the wiki.
+More information on the structure of our microservices can be found in the [Architecture](Architecture) section.
 
 ## The Movies Dataset
 
@@ -13,7 +13,7 @@ More information on the structure of our microservices can be found in the [Arch
 
 ![Movies Dataset](project/dataset.png)
 
-This dataset contains several csv files with metadata with 26 million ratings from 270,000 users for 45,000 movies. Ratings are on a scale of 1-5 and have been obtained from the official GroupLens website.
+This dataset contains several `.csv` files with metadata including 26 million ratings from 270,000 users for 45,000 movies. Ratings are on a scale of 1-5 and have been obtained from the official GroupLens website.
 
 ## The Open Movie Database (OMDb)
 
@@ -29,4 +29,4 @@ This API currently provides over 280,000 movie posters. It is a RESTful web serv
 
 ![Movies Dataset](project/dataset-old.png)
 
-Initially, the plan was to use this dataset to provide the movie posters. But after realizing that this dataset yields very low fidelity links to posters and does not provide a mapping of imdb-ids to poster, we decided to drop this dataset and opt for an API instead.
+Initially, the plan was to use this dataset to self-distribute movie posters. After realizing that this dataset yields very low fidelity links to posters and does not provide a mapping of imdb-ids to posters, we decided to drop this dataset and opted for the above API instead.
