@@ -69,7 +69,4 @@ In a final step, the issue was labeled and added to the project board. From ther
 
 ## Example Workflow
 
-**TODOs:**
-* [ ] story of a feature (how it traverses the board)
-  - [ ] PR with reviewer comment -> request for changes etc.
-  - [ ] screenshot of kanban boards -> story of a feature
+
