@@ -10,6 +10,7 @@
 - [Nest API](https://github.com/kwizapp/kwiz/wiki/Nest-API)
 - [Metadata Service](https://github.com/kwizapp/kwiz/wiki/Metadata-Service)
 - [Poster Service](https://github.com/kwizapp/kwiz/wiki/Poster-Service)
+- [Risk Analysis](https://github.com/kwizapp/kwiz/wiki/Risk-Analysis)
 
 [**Development**](https://github.com/kwizapp/kwiz/wiki/Development)
 
