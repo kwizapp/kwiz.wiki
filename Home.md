@@ -8,7 +8,7 @@ To incorporate exploration and learning, Kwiz presents users with a few key fact
 
 # Documentation
 
-This wiki describes the project (`Kwiz`) that we ([Alex Scheitlin](https://github.com/alexscheitlin), [Roland Schläfli](https://github.com/rschlaefli), and [Nik Zaugg](https://github.com/nikzaugg/)) have worked on as part of our course on `Advanced Software Engineering` at the `University of Zurich`.
+This wiki describes the project (`Kwiz`) that we ([Alex Scheitlin](https://github.com/alexscheitlin), [Roland Schläfli](https://github.com/rschlaefli), and [Nik Zaugg](https://github.com/nikzaugg/)) have worked on as part of our course on _Advanced Software Engineering_ at the University of Zurich.
 
 ## Repositories
 
