@@ -36,7 +36,7 @@ At the beginning of the project the following steps were taken to plan the work 
 - create mockups screens in [Figma](https://www.figma.com/)
 - decide which technologies we want to use
 
-#### User Stories and Issues
+#### User Stories
 
 In a next step, the GitHub Project was initialized with a Github Kanban Board. This step also involved having a meeting and writing User Stories, Issues and decide on the priority of each feature. In the end, we added the following user stories to the **User Stories** column.
 
@@ -55,7 +55,11 @@ In a next step, the GitHub Project was initialized with a Github Kanban Board. T
 
 Each user story has the same structure and includes multiple acceptance criteria. We enforced the structure by creating a [Github Issue Template](https://github.com/kwizapp/.github/blob/master/.github/ISSUE_TEMPLATE/user-story.md).
 
-**TODO:** create issue from user stories and put in backlog... then everyon could pick the issue they want to work on
+#### Issues and Tasks
+
+Before implementing any feature, issues regarding the feature needed to be created. For this, the user stories were split up into more fine-grained tasks which we tracked as Issues on our board. The issues also followed a predefined structure as specified in our organization wide [Github Issue Template](https://github.com/kwizapp/.github/blob/master/.github/ISSUE_TEMPLATE/general.md).
+
+In a final step, the issue was labeled and added to the project board. From there, any of the team members could assign the issue to himself and start working on it.
 
 ## Development Workflow
 
