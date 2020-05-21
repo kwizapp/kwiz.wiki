@@ -5,7 +5,7 @@ Across all of our services, the following points have played a crucial role duri
 1. Use a secure and compact base for the Docker image
 2. Inject the least amount of files and dependencies
 3. Exploit layers/caching to improve build efficiency
-4. Do not expose any secrets that are needed for the build process
+4. Do not embed build secrets in the image
 
 We will use the following `Dockerfile` from our [poster-service](https://github.com/kwizapp/poster-service/blob/dev/Dockerfile.prod) to shortly motivate each one of these points:
 
@@ -56,6 +56,6 @@ To ensure that we only inject what is absolutely necessary into our Docker image
 
 The ordering in `Dockerfiles` plays a crucial role in the efficiency of builds and the resulting time needed, as Docker smartly reuses cached layers when nothing preceding them has changed. We make sure that we use this mechanism efficiently by, e.g., only injecting `package.json` and `package-lock.json` in a first step, which means that dependency installations will only ever be executed when the dependency file actually changed. If we were to inject our entire codebase and then installed dependencies, any change anywhere in our code would trigger a new `npm install`.
 
-## 4. Do not expose any secrets that are needed for the build process
+## 4. Do not embed build secrets in the image
 
 As we have created `kwiz-utils`, our internal library for commonly used code, and decided to host it in the Github Package Registry, our`npm install` commands need an authorization token for said Package Registry (even though the package is public, which is a bit of a nuisance). Such a token has relatively broad permissions and it would be bad to expose it to the public, as anyone getting access to the token could fetch any package associated with a given account. To prevent leakage of these tokens, we inject them only into the first stage of our `Multi-Stage Build`, thus making sure that it is not embedded into the image resulting from our second step.
