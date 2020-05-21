@@ -1,6 +1,6 @@
 [**Kwiz App**](https://github.com/kwizapp/kwiz/wiki)
 
-- [Datasets](https://github.com/kwizapp/kwiz/wiki/Datasets)
+- [Datasources](https://github.com/kwizapp/kwiz/wiki/Datasources)
 - [Roadmap-Changelog](https://github.com/kwizapp/kwiz/wiki/Roadmap-Changelog)
 - [Design](https://github.com/kwizapp/kwiz/wiki/Design)
 
