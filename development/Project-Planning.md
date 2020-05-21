@@ -18,7 +18,7 @@ For this project we decided against using predifined sprints but to work in larg
 
 **v1.0.0** - (until 25.05.2020) - stable version with all planned features for version 1.0.0
 
-**v2.0.0** - (no data) - additional features
+**v2.0.0** - (no specified date) - additional features
 
 ### Coordination and Work Distribution
 
