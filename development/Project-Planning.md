@@ -14,9 +14,52 @@
 
 ### Milestones
 
+For this project we decided against using predifined sprints but to work in larger time spans - Milestones:
+
+**MVP** - (until 03.04.2020) - minimum viable product
+
+**v1.0.0** - (until 25.05.2020) - stable version with all planned features for version 1.0.0
+
 ### Coordination and Work Distribution
 
-- Corona
+**Project Team**
+
+- Alex Scheitlin
+- Roland Schlaefli
+- Nik Zaugg
+
+**Initial Project Planning**
+
+At the beginning of the project the following steps were taken to plan the work to be done:
+
+- brainstorm ideas about possible features for the application
+- create mockups screens in [Figma](https://www.figma.com/)
+- decide which technologies we want to use
+
+**User Stories and Issues**
+
+In a next step, the GitHub Project was initialized with a Github Kanban Board. This step also involved having a meeting and writing User Stories, Issues and decide on the priority of each feature. In the end, we added the following user stories to the **User Stories** column.
+
+- **Story: Metadata API** - provide movie metadata
+- **Story: Poster API** - provide movie poster urls
+- **Story: Landing Screen** - the home screen that players will see when they launch the application
+- **Story: Blurred Poster Screen** - display a blurred movie poster which gets unblured over time
+- **Story: Question Screen** - screen and mechanic for displaying possible answers to the user
+- **Story: Success Screen** - screen and mechanic for when the player aswers a question correclty
+- **Story: Failure Screen** - screen and mechanic for when the player aswers a question wrong
+- **Story: Trivia Screen** - display interesting and related trivia to the currently asked for movie
+- **Story: Game Over** - screen and mechanic for when the player looses
+- **Story: Points Overlay** - components and mechanics to display and track the players points and lives
+- **Story: Question Screen (Bonus)** - additional question type where the player can double the points
+- **Story: Game Parameters** - allow for playing the game with different settings (e.g., difficulty)
+
+Each user story has the same structure and includes multiple acceptance criteria. We enforced the structure by creating a [Github Issue Template](https://github.com/kwizapp/.github/blob/master/.github/ISSUE_TEMPLATE/user-story.md).
+
+**Development Workflow**
+
+Once the development started, the following methodology was applied:
+
+![Workflow](development/Kwiz-Workflow.png)
 
 ## Example Workflow
 
@@ -33,7 +76,5 @@
 - [ ] story of a feature (how it traverses the board)
   - [ ] PR with reviewer comment -> request for changes etc.
   - [ ] screenshot of kanban boards -> story of a feature
-
-![kwiz-kanban-board](https://user-images.githubusercontent.com/22471485/76835353-33cc4c80-682f-11ea-823e-52d65b53799b.png)
 
 We use a [GitHub Kanban Board](https://github.com/orgs/kwizapp/projects/1) to manage user stories, plan development tasks, and monitor the progress of Pull Requests. Every implementation task and user story is formulated as a Github Issue that can be referred to from a PR when making changes anywhere in the code base.
