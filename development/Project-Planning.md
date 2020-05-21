@@ -59,7 +59,7 @@ Each user story has the same structure and includes multiple acceptance criteria
 
 Once the development started, the following methodology was applied:
 
-![Workflow](development/Kwiz-Workflow.png)
+![Workflow](development/workflow.png)
 
 ## Example Workflow
 
