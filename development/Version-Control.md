@@ -4,7 +4,11 @@ We use Git to collaboratively work on the same code base and manage different re
 
 ## Simplified Git-Flow
 
-To manage changes to our source code, we use a simplified [Gitflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow) Workflow. More specifically, we apply the following procedures:
+To manage changes to our source code, we use a simplified [Gitflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow) Workflow.
+
+![Branching Strategy](development/branching.png)
+
+More specifically, we apply the following procedures:
 
 - The `master` branch serves as the release branch and is automatically deployed to production using Github Actions. Releases are tagged on the `master` branch to provide easy access to release snapshots.
 - The `dev` branch contains the latest changes to the source code that have been merged but not yet released. The `dev` branch is automatically deployed to a separate staging environment.
@@ -17,6 +21,8 @@ Merging changes from feature branches to the dev branch or from the dev branch t
 
 ### Merging Feature Branches (`feature` -> `dev`)
 
+![Feature to Dev](development/merge-dev.png)
+
 To merge a code change into the `dev` branch, the following restrictions apply for merges across the services:
 
 - PRs must be approved by at least one reviewer (other than the author)
@@ -27,6 +33,8 @@ To merge a code change into the `dev` branch, the following restrictions apply f
 When a feature branch is merged into the `dev` branch, it must be **squashed** to ensure a clean history on the `dev` and `master` branches.
 
 ### Cutting a New Release (`dev` -> `master`)
+
+![Dev to Master](development/merge-master.png)
 
 In addition to all of the restrictions that apply for feature branches, the following additions apply:
 
