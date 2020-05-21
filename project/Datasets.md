@@ -18,10 +18,10 @@ This dataset contains several csv files with metadata with 26 million ratings fr
 
 This API currently provides over 280,000 movie posters. It is a RESTful web service that can be accessed once an [API Key](https://omdbapi.com/apikey.aspx) has been generated.
 
-## Why we discarded one dataset
+## Discarded Dataset: movielens-20m-posters-for-machine-learning
 
-Initially, the plan was to use the dataset **movielens-20m-posters-for-machine-learning**.
+> as published on [Kaggle](https://www.kaggle.com/ghrzarea/movielens-20m-posters-for-machine-learning)
 
-https://www.kaggle.com/ghrzarea/movielens-20m-posters-for-machine-learning
+![Movies Dataset](project/dataset.png)
 
-But after realizing that this dataset yields very low fidelity links to posters and does not provide a mapping of imdb-ids to poster, we decided to drop this dataset and opt for an API instead.
+Initially, the plan was to use this dataset to provide the movie posters. But after realizing that this dataset yields very low fidelity links to posters and does not provide a mapping of imdb-ids to poster, we decided to drop this dataset and opt for an API instead.
