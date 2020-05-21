@@ -29,5 +29,3 @@
 - [API: Poster Service](https://github.com/kwizapp/kwiz/wiki/API-Reference:-Poster-Service)
 
 [**Contributions**](https://github.com/kwizapp/kwiz/wiki/Contributions)
-
-[**Further Resources**](https://github.com/kwizapp/kwiz/wiki/Further-Resources)
