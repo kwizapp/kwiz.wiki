@@ -34,7 +34,7 @@ At the beginning of the project the following steps were taken to plan the work 
 - create mockups screens in [Figma](https://www.figma.com/)
 - decide which technologies we want to use
 
-### Coordination and Work Distribution
+#### Coordination and Work Distribution
 
 Work distributions was generllay considered: "first come first served" - meaning that whenever you did not have any issue assigned to yourself, you could pick one from the board. Also, we did not split up our team into backend/frontend responsibilities. This worked well for everyone, as we already knew each other before the course and we were sure that everyone would contribute their share to the project.
 
