@@ -8,7 +8,7 @@
 
 ### Kanban Board
 
-![Kanban Board](development/Kwiz-Kanban.png)
+![Kanban Board](development/kanban.png)
 
 ### Milestones
 
@@ -59,8 +59,8 @@ Each user story has the same structure and includes multiple acceptance criteria
 
 ## Development Workflow
 
-  - [ ] pick issue from backlog
-  - [ ] most PRs are connected to an issue/story -> setup/small fixed directly in PR
+- [ ] pick issue from backlog
+- [ ] most PRs are connected to an issue/story -> setup/small fixed directly in PR
 
 Once the development started, the following methodology was applied:
 
@@ -76,7 +76,6 @@ Once the development started, the following methodology was applied:
   - [ ] issue distribution as group
   - [ ] weekly meetings
 
-
-- [ ] story of a feature (how it traverses the board)
+* [ ] story of a feature (how it traverses the board)
   - [ ] PR with reviewer comment -> request for changes etc.
   - [ ] screenshot of kanban boards -> story of a feature
