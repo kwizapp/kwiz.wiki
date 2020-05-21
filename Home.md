@@ -8,7 +8,7 @@ To incorporate exploration and learning, Kwiz presents users with a few key fact
 
 # Documentation
 
-This wiki describes the project (`Kwiz`) that we ([Alex Scheitlin](https://github.com/alexscheitlin), [Roland Schläfli](https://github.com/rschlaefli), and [Nik Zaugg](https://github.com/nikzaugg/)) have worked on as part of our course on _Advanced Software Engineering_ at the University of Zurich.
+This wiki describes the project (`Kwiz`) that we ([Alex Scheitlin](https://github.com/alexscheitlin), [Roland Schläfli](https://github.com/rschlaefli), and [Nik Zaugg](https://github.com/nikzaugg/)) have worked on as part of our course on [Advanced Software Engineering](https://www.ifi.uzh.ch/en/seal/teaching/courses/ase.html) ([Project Instructions](https://pasqualesalza.github.io/uzh-ase-spring-2020/project_instructions)) at the University of Zurich.
 
 ## Repositories
 
@@ -38,6 +38,3 @@ The following provides a short overview of our documentation structure:
 | [**Development**](https://github.com/kwizapp/kwiz/wiki/Development)             | Introduces and motivates the development and devops practices (as taught in the course) that we have applied to our project by means of automated systems, tooling, and workflows.                                                             |
 | [**Reference**](https://github.com/kwizapp/kwiz/wiki/Reference)                 | Provides an overview of all the APIs that we have developed for the purpose of our application.                                                                                                                                               |
 | [**Contributions**](https://github.com/kwizapp/kwiz/wiki/Contributions)         | Introduces the guidelines that we have developed and tried to follow while collaborating on the Kwiz project. These are also the guidelines that we would suggest any further contributors follow, if this were an active open source project. |
-| [**Further Resources**](https://github.com/kwizapp/kwiz/wiki/Further-Resources) | Lists some important auxiliary resources (e.g., the course website).                                                                                                                                                                           |
-
-
