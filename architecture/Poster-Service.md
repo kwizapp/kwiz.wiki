@@ -2,7 +2,6 @@
 - [ ] what does this service do?
 - [ ] how does it handle scaling etc?
 - [ ] why this technology? why is it good for the use case?
-- [ ] (in project README) add short desrciption of how to understand the code/repository structure -> (e.g., components/pages/services/util ....)
 
 ![Poster Service](architecture/Poster-Service.png)
 
