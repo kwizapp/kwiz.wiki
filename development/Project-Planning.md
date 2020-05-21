@@ -10,6 +10,12 @@
 
 ![Kanban Board](development/kanban-board.png)
 
+## Development Workflow
+
+Once the development started, the following methodology was applied:
+
+![Workflow](development/workflow-sketch.png)
+
 ### Milestones
 
 For this project we decided against using predifined sprints but to work in larger time spans - Milestones:
@@ -60,12 +66,6 @@ Before implementing any feature, issues regarding the feature needed to be creat
 ![image](https://user-images.githubusercontent.com/22471485/82552765-05d2f380-9b63-11ea-99fc-e4d5a84a1f33.png)
 
 In a final step, the issue was labeled and added to the project board. From there, any of the team members could assign the issue to himself and start working on it.
-
-## Development Workflow
-
-Once the development started, the following methodology was applied:
-
-![Workflow](development/workflow-sketch.png)
 
 ## Example Workflow
 
