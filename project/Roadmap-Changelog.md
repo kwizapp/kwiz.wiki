@@ -2,11 +2,15 @@
 
 > main features and milestones
 
-![Time Plan](project/timeline.png)
+![Time Plan](project/project-timeline.png)
+
+# MVP
+
+The features of the mvp, which was finished
 
 # V2.0.0
 
-**TODO**: add timespan of work (weeks)
+# V2.0.0
 
 While we have finished an initial `v1.0.0` of `Kwiz`, there are many ideas left to be implemented. We have added ideas for future work to a `v2.0.0` milestone and dedicate this space to shortly introduce the most prominent ones.
 
@@ -38,19 +42,3 @@ Such question types could allow for guessing...
 **"Movie Ninja"**
 
 - … a more gamified “Fruit Ninja” mode where wrong facts need to be slashed
-
-# V1.0.0
-
-**TODO**: add timespan of work (weeks)
-
-**TODO**
-
-- [ ] mention issues/features
-
-# MVP
-
-**TODO**: add timespan of work (weeks)
-
-**TODO**
-
-- [ ] add bullet points from presentation
