@@ -12,8 +12,8 @@ Given that we chose to use a few new technologies, our initial assessment (as se
 
 For the remainder of our initial technical decisions, we have found that we would still approach them in the same way: our backend has been quite interesting to develop and the MVC approach gave the code a structure that is often missing in `Node.js` projects. Furthermore, the microservices have been very easy to develop and have caused almost no overhead due to the simplicity of the `micro` framework. We were able to get the microservices working very early on, which we attribute at least partly to our choice of technologies.
 
-What we did not explicitly state in our initial assessment were the many procedural decisions that we had to make while working on the project (as described in depth in the remainder of this wiki). When looking at our working process and the continuous progress we were able to make, we identified a few key points that helped us:
+What we did not explicitly state in our initial assessment were the many procedural decisions that we had to make while working on the project (as described in depth in the remainder of this wiki). When looking at our working process and the continuous progress we were able to make, we identified a few key points that stand out:
 
 - Creating mockups on whiteboards and using tools allowed us to very quickly generate ideas and prototype without being held up by technicalities or needing to learn new technologies first
 - Creating user stories allowed us to imagine the potential use cases for _Kwiz_ and enabled us to know when something was "done", as well as ensuring that we were working on a common "vision" of our project (in conjunction with mockups)
-- Implementing continuous integration with linting and testing early on greatly reduced the manual workload over the long run
+- Implementing continuous integration with linting, formatting, and testing early on greatly reduced the manual workload, as well as the potential for discussions, over the long run
