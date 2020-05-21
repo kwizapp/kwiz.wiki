@@ -8,7 +8,7 @@
 
 ### Kanban Board
 
-![Kanban Board](development/kanban.png)
+![Kanban Board](development/kanban-board.png)
 
 ### Milestones
 
