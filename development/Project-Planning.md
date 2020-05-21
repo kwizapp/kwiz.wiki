@@ -20,13 +20,19 @@ For this project we decided against using predifined sprints but to work in larg
 
 **v2.0.0** - (no specified date) - additional features
 
-### Coordination and Work Distribution
+### Project Planning
 
 At the beginning of the project the following steps were taken to plan the work to be done:
 
 - brainstorm ideas about possible features for the application
 - create mockups screens in [Figma](https://www.figma.com/)
 - decide which technologies we want to use
+
+### Coordination and Work Distribution
+
+Work distributions was generllay considered: "first come first served" - meaning that whenever you did not have any issue assigned to yourself, you could pick one from the board. Also, we did not split up our team into backend/frontend responsibilities. This worked well for everyone, as we already knew each other before the course and we were sure that everyone would contribute their share to the project.
+
+**Weekly Meetings:** We held online meetings in Microsoft Teams each week to decide on which features to implement next and to talk about the current progress, eventual problems and challenges. These meetings were very valuable, as it helped us stay on track for the goals that we set for ouselves (Milestones).
 
 #### User Stories
 
@@ -57,9 +63,6 @@ In a final step, the issue was labeled and added to the project board. From ther
 
 ## Development Workflow
 
-- [ ] pick issue from backlog
-- [ ] most PRs are connected to an issue/story -> setup/small fixed directly in PR
-
 Once the development started, the following methodology was applied:
 
 ![Workflow](development/workflow-sketch.png)
@@ -67,13 +70,6 @@ Once the development started, the following methodology was applied:
 ## Example Workflow
 
 **TODOs:**
-
-- [ ] introdution paragraph with general process
-
-  - [ ] no sprints/scrum, but predefined milestones
-  - [ ] issue distribution as group
-  - [ ] weekly meetings
-
 * [ ] story of a feature (how it traverses the board)
   - [ ] PR with reviewer comment -> request for changes etc.
   - [ ] screenshot of kanban boards -> story of a feature
