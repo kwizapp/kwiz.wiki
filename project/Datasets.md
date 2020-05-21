@@ -2,7 +2,9 @@ Datasets and APIs provide the backbone for the functionality of our application.
 
 **The Movies Dataset** as published on [Kaggle](https://www.kaggle.com/rounakbanik/the-movies-dataset)
 
-This dataset also has files containing 26 million ratings from 270,000 users for all 45,000 movies. Ratings are on a scale of 1-5 and have been obtained from the official GroupLens website.
+![Movies Dataset](project/dataset.png)
+
+This dataset contains several csv files with metadata with 26 million ratings from 270,000 users for 45,000 movies. Ratings are on a scale of 1-5 and have been obtained from the official GroupLens website.
 
 **The Open Movie Database** as exposed through an [API](https://omdbapi.com/)
 
