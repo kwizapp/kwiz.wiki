@@ -21,6 +21,7 @@
 
 - [Code Quality](https://github.com/kwizapp/kwiz/wiki/Code-Quality)
 - [Testing](https://github.com/kwizapp/kwiz/wiki/Testing)
+- [Build](https://github.com/kwizapp/kwiz/wiki/Build)
 - [Deployment](https://github.com/kwizapp/kwiz/wiki/Deployment)
 
 [**Reference**](https://github.com/kwizapp/kwiz/wiki/Reference)
