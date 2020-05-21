@@ -1,4 +1,4 @@
-All our micro-services are continuously deployed to Heroku.
+All our micro-services are continuously deployed to Heroku
 
 **TODOs**:
 
