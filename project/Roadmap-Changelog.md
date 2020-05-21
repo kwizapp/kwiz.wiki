@@ -1,6 +1,8 @@
-> Please, report a timeline that gives an overview of the development. You can use a Gantt chart, for instance.
+# Project Timeline
 
-**TODO:** add simple time-plan illustration with key milestones etc.
+> main features and milestones
+
+![Time Plan](project/timeline.png)
 
 # V2.0.0
 
@@ -37,21 +39,18 @@ Such question types could allow for guessing...
 
 - … a more gamified “Fruit Ninja” mode where wrong facts need to be slashed
 
-
 # V1.0.0
+
 **TODO**: add timespan of work (weeks)
 
 **TODO**
+
 - [ ] mention issues/features
 
-
 # MVP
+
 **TODO**: add timespan of work (weeks)
 
 **TODO**
+
 - [ ] add bullet points from presentation
-
-
-
-
-
