@@ -1,0 +1,1 @@
+Describe build step of CI pipeline
