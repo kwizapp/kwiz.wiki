@@ -22,14 +22,6 @@ For this project we decided against using predifined sprints but to work in larg
 
 ### Coordination and Work Distribution
 
-**Project Team**
-
-- Alex Scheitlin
-- Roland Schlaefli
-- Nik Zaugg
-
-#### Initial Project Planning
-
 At the beginning of the project the following steps were taken to plan the work to be done:
 
 - brainstorm ideas about possible features for the application
