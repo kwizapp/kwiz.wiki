@@ -69,4 +69,16 @@ In a final step, the issue was labeled and added to the project board. From ther
 
 ## Example Workflow
 
+The following screenshots show an outtake of a feature implementation, namely **The Question Screen**, which shows 4 possible options that the user can choose from (select which movie was shown before).
 
+**1. The issue is created and describes the criteria that need to be fulfilled**
+![Issue](development/issue.png)
+
+**2. After implementing the feature, the Pull Request is created**
+![Issue](development/pull-request.png)
+
+**3. Every merge into `dev` needs at least one approval. The PR is reviewed.**
+![Issue](development/review.png)
+
+**4. After making the requested changes, the PR can be merged. Multiple CI checks ensure good code quality.**
+![Issue](development/merge.png)
