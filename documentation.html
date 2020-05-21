@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Documentation </title>
+    <title>Kwiz</title>
     <style>/*!
  * Bootstrap v3.4.1 (https://getbootstrap.com/)
  * Copyright 2011-2019 Twitter, Inc.
@@ -692,7 +692,7 @@ if("undefined"==typeof jQuery)throw new Error("Bootstrap's JavaScript requires j
             <span class="icon-bar"></span>
             <span class="icon-bar"></span>
           </button>
-          <a class="navbar-brand doc-title" href="#page-top">Documentation </a>
+          <a class="navbar-brand doc-title" href="#page-top">Kwiz</a>
         </div>
         <div id="navbar" class="navbar-collapse collapse">
           <ul class="nav navbar-nav">
@@ -712,7 +712,7 @@ if("undefined"==typeof jQuery)throw new Error("Bootstrap's JavaScript requires j
 <ul class="nav"><li><a href="#Project-Planning">Project Planning</a></li><li><a href="#Version-Control">Version Control</a></li><li><a href="#Dependency-Management">Dependency Management</a></li></ul><p><a href="#Continuous-Integration"><strong>Continuous Integration</strong></a></p>
 <ul class="nav"><li><a href="#Code-Quality">Code Quality</a></li><li><a href="#Testing">Testing</a></li><li><a href="#Build">Build</a></li><li><a href="#Deployment">Deployment</a></li></ul><p><a href="#Reference"><strong>Reference</strong></a></p>
 <ul class="nav"><li><a href="#Components-Ionic-App">Components: Ionic App</a></li><li><a href="#API-Reference-Nest-API">API: Nest API</a></li><li><a href="#API-Reference-Metadata-Service">API: Metadata Service</a></li><li><a href="#API-Reference-Poster-Service">API: Poster Service</a></li></ul>
-              
+              <div class="footer">Made with <3; @alexscheitlin, @rschlaefli, @nikzaugg</div>
             </div>
           </div>
         </div>
@@ -1331,7 +1331,54 @@ As the name suggests, the API uses <a href="https://nestjs.com/">Nest.js</a>, wh
       expect(randomMovie.posterPath).not.toBe(MOVIE.posterPath)
     })
 })</pre><p class="page" id="Build"></p><h1>Build</h1>
-<p>After the CI Pipeline passed the linting and formatting checks and all tests have been executed successfully, the docker docker images are built and pushed to docker hub.</p>
+<p>After linting and formatting checks and all tests have successfully completed, the third step in our CI pipeline is the building of our Docker images (for each of the services).</p>
+<p>Across all of our services, the following points have played a crucial role during development of our Docker build procedures:</p>
+<ol>
+<li>Use a secure and compact base for the Docker image</li>
+<li>Inject the least amount of files and dependencies</li>
+<li>Exploit layers/caching to improve build efficiency</li>
+<li>Do not embed build secrets in the image</li>
+</ol>
+<p>We will use the following <code>Dockerfile</code> from our <a href="https://github.com/kwizapp/poster-service/blob/dev/Dockerfile.prod">poster-service</a> to shortly motivate each one of these points:</p>
+<pre class="hljs"><span class="hljs-comment"># --- DEPENDENCIES ---</span>
+<span class="hljs-keyword">FROM</span> node:<span class="hljs-number">14</span>-alpine AS deps
+
+<span class="hljs-keyword">ARG</span> NODE_AUTH_TOKEN
+<span class="hljs-keyword">ENV</span> NODE_ENV=<span class="hljs-string">"production"</span>
+
+<span class="hljs-comment"># inject and install dependencies</span>
+<span class="hljs-keyword">COPY</span><span class="bash"> --chown=1000:0 package.json package-lock.json /app/</span>
+<span class="hljs-keyword">COPY</span><span class="bash"> .npmrc.ci /app/.npmrc</span>
+<span class="hljs-keyword">WORKDIR</span><span class="bash"> /app</span>
+<span class="hljs-keyword">RUN</span><span class="bash"> <span class="hljs-built_in">set</span> -x &amp;&amp; npm ci --only=production</span>
+
+<span class="hljs-comment"># --- RUNTIME ---</span>
+<span class="hljs-keyword">FROM</span> node:<span class="hljs-number">14</span>-alpine
+
+<span class="hljs-keyword">ENV</span> API_KEY=
+<span class="hljs-keyword">ENV</span> PORT=<span class="hljs-number">3002</span>
+
+<span class="hljs-comment"># inject dependencies</span>
+<span class="hljs-keyword">COPY</span><span class="bash"> --from=deps --chown=1000:0 /app/node_modules /app/node_modules</span>
+
+<span class="hljs-comment"># inject service logic</span>
+<span class="hljs-keyword">COPY</span><span class="bash"> --chown=1000:0 package.json /app/package.json</span>
+<span class="hljs-keyword">COPY</span><span class="bash"> --chown=1000:0 src /app/src</span>
+<span class="hljs-keyword">COPY</span><span class="bash"> --chown=1000:0 serve.sh /serve.sh</span>
+<span class="hljs-keyword">RUN</span><span class="bash"> <span class="hljs-built_in">set</span> -x &amp;&amp; chmod u+x /serve.sh</span>
+
+<span class="hljs-comment"># switch to a non-root user</span>
+<span class="hljs-keyword">USER</span> <span class="hljs-number">1000</span>
+
+<span class="hljs-comment"># start the micro server on a dynamic port (as required by Heroku)</span>
+<span class="hljs-keyword">CMD</span><span class="bash"> <span class="hljs-string">"/serve.sh"</span></span></pre><h2 id="1-use-a-secure-and-compact-base-for-the-docker-image">1. Use a secure and compact base for the Docker image</h2>
+<p>As we want to keep our Docker images small, secure, and free of potentially exploitable or unnecessary dependencies, we decided to use the <a href="https://alpinelinux.org/">Alpine Linux</a> distribution as a base for our images. Alpine is optimized for simplicity and incorporates advanced security features, reducing the overall attack surface and image size of our build artifacts.</p>
+<h2 id="2-inject-the-least-amount-of-files-and-dependencies">2. Inject the least amount of files and dependencies</h2>
+<p>To ensure that we only inject what is absolutely necessary into our Docker images, we apply <code>Multi-Stage Builds</code> across all of our services. This approach allows us to include build dependencies in the first stage, but to then only copy what is needed into the second stage (e.g., compiled sources). The resulting images are smaller and more secure than images that contain all of the development dependencies and auxiliary files of an application.</p>
+<h2 id="3-exploit-layers-caching-to-improve-build-efficiency">3. Exploit layers/caching to improve build efficiency</h2>
+<p>The ordering in <code>Dockerfiles</code> plays a crucial role in the efficiency of builds and the resulting time needed, as Docker smartly reuses cached layers when nothing preceding them has changed. We make sure that we use this mechanism efficiently by, e.g., only injecting <code>package.json</code> and <code>package-lock.json</code> in a first step, which means that dependency installations will only ever be executed when the dependency file actually changed. If we were to inject our entire codebase and then installed dependencies, any change anywhere in our code would trigger a new <code>npm install</code>.</p>
+<h2 id="4-do-not-embed-build-secrets-in-the-image">4. Do not embed build secrets in the image</h2>
+<p>As we have created <code>kwiz-utils</code>, our internal library for commonly used code, and decided to host it in the Github Package Registry, our<code>npm install</code> commands need an authorization token for said Package Registry (even though the package is public, which is a bit of a nuisance). Such a token has relatively broad permissions and it would be bad to expose it to the public, as anyone getting access to the token could fetch any package associated with a given account. To prevent leakage of these tokens, we inject them only into the first stage of our <code>Multi-Stage Build</code>, thus making sure that it is not embedded into the image resulting from our second step.</p>
 <p class="page" id="Deployment"></p><h1>Deployment</h1>
 <p>All micro-services are automatically deployed to Heroku as a last step of the continous integration pipeline. A new deployment will be triggered every time a pull request to one of the two main branches is made (either to <code>dev</code> or <code>master</code>).</p>
 <h2 id="deployment-steps">Deployment Steps</h2>
@@ -1412,19 +1459,19 @@ As the name suggests, the API uses <a href="https://nestjs.com/">Nest.js</a>, wh
 </thead>
 <tbody>
 <tr>
-<td><a href="https://github.com/kwizapp/kwiz/wiki/Components:-Ionic-App"><strong>Components: Ionic App</strong></a></td>
+<td><a href="#Components-Ionic-App"><strong>Components: Ionic App</strong></a></td>
 <td>Description of different pages and UI components</td>
 </tr>
 <tr>
-<td><a href="https://github.com/kwizapp/kwiz/wiki/API-Reference:-Nest-API"><strong>API Reference: Nest API</strong></a></td>
+<td><a href="#API-Reference-Nest-API"><strong>API: Nest API</strong></a></td>
 <td>GraphQL API endpoints providing movie data and scoring functionality</td>
 </tr>
 <tr>
-<td><a href="https://github.com/kwizapp/kwiz/wiki/API-Reference:-Metadata-Service"><strong>API Reference: Metadata Service</strong></a></td>
+<td><a href="#API-Reference-Metadata-Service"><strong>API: Metadata Service</strong></a></td>
 <td>REST endpoints providing information about movies</td>
 </tr>
 <tr>
-<td><a href="https://github.com/kwizapp/kwiz/wiki/API-Reference:-Poster-Service"><strong>API Reference: Poster Service</strong></a></td>
+<td><a href="#API-Reference-Poster-Service"><strong>API: Poster Service</strong></a></td>
 <td>REST endpoints providing URLs to movie posters</td>
 </tr>
 </tbody>
