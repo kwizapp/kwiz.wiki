@@ -1,3 +1,5 @@
+TODO: add basic repo structure overview in REPO
+
 ![Ionic App](architecture/Ionic-App.png)
 
 The **Ionic App** is responsible for providing the user with the interface for our application. The Frontend is built using modern web technologies such as the [**ReactJS**](https://reactjs.org/) library and [**Typescript**](https://www.typescriptlang.org/). Furthermore, we leverage the [**Ionic Framework**](https://ionicframework.com/), which is an
