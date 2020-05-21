@@ -1,10 +1,14 @@
-Datasets and APIs provide the backbone for the functionality of our application. Kwiz depends on two main sources of information.
+Datasets and APIs provide the backbone for the functionality of our application. Kwiz depends on two main sources of information:
+
+- The Movies Dataset
+- The OpenMovie Database (OMDb)
 
 Each of the data sources used in `Kwiz` is managed by a separate microservice. More specifically, the `metadata-service` returns metadata for a given movie whereas the `poster-service` returns a movie poster for a given IMDb ID.
 
 More information on the structure of our microservices can be found in the [Architecture](Architecture) section of the wiki.
 
 ## The Movies Dataset
+
 > as published on [Kaggle](https://www.kaggle.com/rounakbanik/the-movies-dataset)
 
 ![Movies Dataset](project/dataset.png)
@@ -12,6 +16,7 @@ More information on the structure of our microservices can be found in the [Arch
 This dataset contains several csv files with metadata with 26 million ratings from 270,000 users for 45,000 movies. Ratings are on a scale of 1-5 and have been obtained from the official GroupLens website.
 
 ## The Open Movie Database (OMDb)
+
 > as exposed through an [API](https://omdbapi.com/)
 
 ![OMDB API](project/api.png)
