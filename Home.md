@@ -1,4 +1,4 @@
-- **!TODO!** [PLACEHOLDER - take screenshots of app and place them into Figma (3-5 screens next to each other), then create one image and place it here]
+![Kwiz App](kwiz-app.png)
 
 The premise of our game, which we call _Kwiz_, is to answer movie-related questions based on movie posters (we use movie as a general term, which also includes series). After starting the game, players are shown a blurred image of a movie poster that increasingly unblurs over the course of a short time period.
 
