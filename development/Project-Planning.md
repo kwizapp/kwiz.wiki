@@ -2,7 +2,7 @@
 
 **High Level**
 
-- we used a [GitHub Kanban Board](https://github.com/orgs/kwizapp/projects/1) board to track stories/tasks/bugs as GitHub issues
+- we use a [GitHub Kanban Board](https://github.com/orgs/kwizapp/projects/1) board to track stories/tasks/bugs as GitHub issues. Every implementation task and user story is formulated as a Github Issue that can be referred to from a PR when making changes anywhere in the code base.
 - issues were worked on in a separate branches
 - every merge needed a Pull Request and at least 1 review (2 from `master` into `dev`)
 
@@ -78,5 +78,3 @@ Once the development started, the following methodology was applied:
 - [ ] story of a feature (how it traverses the board)
   - [ ] PR with reviewer comment -> request for changes etc.
   - [ ] screenshot of kanban boards -> story of a feature
-
-We use a [GitHub Kanban Board](https://github.com/orgs/kwizapp/projects/1) to manage user stories, plan development tasks, and monitor the progress of Pull Requests. Every implementation task and user story is formulated as a Github Issue that can be referred to from a PR when making changes anywhere in the code base.
