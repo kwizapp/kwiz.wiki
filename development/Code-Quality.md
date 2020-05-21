@@ -39,19 +39,21 @@ export const buildMetadataServiceURL = (
 };
 ```
 
-## Linting
+## Linting and Formatting
 
-We apply appropriate ESLint rules across our projects...
+We apply appropriate [ESLint](https://eslint.org/) rules across our projects to statically analyze the source code to find and fix problems. Moreover, we use [Prettier](https://prettier.io/) to format the source code to ensure consistency across commits of different developers.
 
-## Code Style / Formatting
+Both checks are automatically done before every commit (locally) and also integrated in the CI pipeline.
 
-All code is formatted using [Prettier](https://prettier.io/) to ensure consistency...
+To use the same configuration for all repositories, we've created custom rules:
+- [kwiz-dotfiles/eslint-configs](https://github.com/kwizapp/kwiz-dotfiles/tree/dev/eslint-configs)
+- [kwiz-dotfiles/prettier-config](https://github.com/kwizapp/kwiz-dotfiles/tree/dev/prettier-config)
 
 ## Static Analysis
 
 To ensure good code quality, we use the Sonarcloud platform to run static analysis on our code.
 
-| service | maintainability |
+| Service | Maintainability |
 | ------- | --------------- |
 | ionic-app | [![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=kwizapp_ionic-app&metric=sqale_rating)](https://sonarcloud.io/dashboard?id=kwizapp_ionic-app) |
 | nest-api | [![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=kwizapp_nest-api&metric=sqale_rating)](https://sonarcloud.io/dashboard?id=kwizapp_nest-api) |
