@@ -9,8 +9,8 @@ The following table gives a brief overview of the steps involved in the CI pipel
 | Topic                                                                 | Description                                                                               |
 | --------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
 | [**Code Quality**](https://github.com/kwizapp/kwiz/wiki/Code-Quality) | Shows how we ensure a high level of code quality using linters, static analysis and more. |
-| [**Build**](https://github.com/kwizapp/kwiz/wiki/Build)               | **TODO**                                                                                  |
 | [**Testing**](https://github.com/kwizapp/kwiz/wiki/Testing)           | Shows how we use unit and end-to-end tests for new features.                              |
-| [**Deployment**](https://github.com/kwizapp/kwiz/wiki/Deployment)     | Explains the different types of deployments.                                              |
+| [**Build**](https://github.com/kwizapp/kwiz/wiki/Build)               | Describes how we package our application with Docker.                                                                                  |
+| [**Deployment**](https://github.com/kwizapp/kwiz/wiki/Deployment)     | Explains the different types of deployments we use.                                              |
 
 Have a look at one of the GitHub Actions to see how the CI pipeline is configured (e.g., [ionic-app](https://github.com/kwizapp/ionic-app/blob/dev/.github/workflows/main.yml)).
