@@ -1,4 +1,4 @@
-**ToDo:** add figure of CI pipeline -> use Figma
+[CI Pipeline](development/ci-pipeline.png)
 
 We use [GitHub Actions](https://github.com/features/actions) to automate our workflow and build a continuous integration (CI) pipeline. The main tools we use in our pipeline are:
 
