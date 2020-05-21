@@ -2,7 +2,7 @@ To ensure a high level of source code quality, we use a bunch of different tools
 
 ## Source Code Documentation
 
-We use different types of documentation for `kwiz`:
+We use different types of documentation for `kwiz` which are listed below. This ensures that people new to this repository can understand (i) what this application is about, (ii) how it was implemented, (iii) how it can be extended, and (iii) how it can be built and deployed.
 
 - **README**s (e.g., [metadata-service](https://github.com/kwizapp/metadata-service)) that describe the purpose and structure of the repository, how it can be installed, started, and tested.
 - **API Documentation**s (e.g., [nest-api](https://github.com/kwizapp/kwiz/wiki/API-Reference:-Nest-API)) describe in detail which requests can be made to the REST and GraphQL endpoints and what the parameters and their default values are as well as examples of requests and their responses.
