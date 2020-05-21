@@ -3,6 +3,7 @@
 - [Data Sources](https://github.com/kwizapp/kwiz/wiki/Data-Sources)
 - [Roadmap-Changelog](https://github.com/kwizapp/kwiz/wiki/Roadmap-Changelog)
 - [Design](https://github.com/kwizapp/kwiz/wiki/Design)
+- [Risk Analysis](https://github.com/kwizapp/kwiz/wiki/Risk-Analysis)
 
 [**Architecture**](https://github.com/kwizapp/kwiz/wiki/Architecture)
 
@@ -10,7 +11,6 @@
 - [Nest API](https://github.com/kwizapp/kwiz/wiki/Nest-API)
 - [Metadata Service](https://github.com/kwizapp/kwiz/wiki/Metadata-Service)
 - [Poster Service](https://github.com/kwizapp/kwiz/wiki/Poster-Service)
-- [Risk Analysis](https://github.com/kwizapp/kwiz/wiki/Risk-Analysis)
 
 [**Development**](https://github.com/kwizapp/kwiz/wiki/Development)
 
