@@ -12,4 +12,4 @@ All our micro-services are continuously deployed to Heroku. The deployment is th
 
 [nest-api](https://kwiz-nest-api.herokuapp.com/graphql)
 
-[ionic-app](https://kwiz-ionic-app.herokuapp.com/home)
+[ionic-app](https://kwiz-ionic-app.herokuapp.com)
