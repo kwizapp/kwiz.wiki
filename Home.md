@@ -1,5 +1,3 @@
-**ToDo:** Adjust overview on the bottom once the pages are done.
-
 ![Kwiz App](kwiz-app.png)
 
 The premise of our game, which we call _Kwiz_, is to answer movie-related questions based on movie posters (we use movie as a general term, which also includes series). After starting the game, players are shown a blurred image of a movie poster that increasingly unblurs over the course of a short time period.
@@ -33,9 +31,10 @@ The structure of the umbrella repository can be broken down as follows:
 
 The following provides a short overview of our documentation structure:
 
-| Topic                                                                           | Description                                                                                                                                                                                                                                    |
-| ------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [**Project Overview**](https://github.com/kwizapp/kwiz/wiki)                    | Introduces our project and the datasets we have used to develop it, as well as the issues we still have on our roadmap.                                                                                                                        |
-| [**Architecture**](https://github.com/kwizapp/kwiz/wiki/Architecture)           | Describes the architecture of our microservice application and how we integrate everything into a single service.                                                                                                                              |
-| [**Development**](https://github.com/kwizapp/kwiz/wiki/Development)             | Introduces and motivates the development and devops practices (as taught in the course) that we have applied to our project by means of automated systems, tooling, and workflows.                                                             |
-| [**Reference**](https://github.com/kwizapp/kwiz/wiki/Reference)                 | Provides an overview of all the APIs that we have developed for the purpose of our application.                                                                                                                                               |
+| Topic                                                                                     | Description                                                                                                                                                        |
+| ----------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| [**Project Overview**](https://github.com/kwizapp/kwiz/wiki)                              | Introduces our project and the datasets we have used to develop it, as well as the issues we still have on our roadmap.                                            |
+| [**Architecture**](https://github.com/kwizapp/kwiz/wiki/Architecture)                     | Describes the architecture of our microservice application and how we integrate everything into a single service.                                                  |
+| [**Development**](https://github.com/kwizapp/kwiz/wiki/Development)                       | Describes how the project was planned, how we organized ourselves and explains how we applied a agile software development methodology.                                                       |
+| [**Continuous Integration**](https://github.com/kwizapp/kwiz/wiki/Continuous-Integration) | Introduces and motivates the devops practices (as taught in the course) that we have applied to our project by means of automated systems, tooling, and workflows. |
+| [**Reference**](https://github.com/kwizapp/kwiz/wiki/Reference)                           | Provides an overview of all the APIs that we have developed for the purpose of our application.                                                                    |
