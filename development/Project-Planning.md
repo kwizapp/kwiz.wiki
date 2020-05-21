@@ -16,7 +16,7 @@ Once the development started, the following methodology was applied:
 
 ### Milestones
 
-For this project we decided against using predifined sprints but to work in larger time spans - Milestones:
+For this project we decided against using pre-defined sprints but to work in larger time spans - Milestones:
 
 **MVP** - (until 03.04.2020) - minimum viable product
 
