@@ -43,11 +43,9 @@ export const buildMetadataServiceURL = (
 
 We apply appropriate [ESLint](https://eslint.org/) rules across our projects to statically analyze the source code to find and fix problems. Moreover, we use [Prettier](https://prettier.io/) to format the source code to ensure consistency across commits of different developers.
 
-Both checks are automatically done before every commit (locally) and also integrated in the CI pipeline.
+Both checks are automatically performed before every commit (locally) and also integrated in the CI pipeline.
 
-To use the same configuration for all repositories, we've created custom rules:
-- [kwiz-dotfiles/eslint-configs](https://github.com/kwizapp/kwiz-dotfiles/tree/dev/eslint-configs)
-- [kwiz-dotfiles/prettier-config](https://github.com/kwizapp/kwiz-dotfiles/tree/dev/prettier-config)
+To ensure consistency of linting and formatting rules across repositories, we have created an auxiliary [repository](https://github.com/kwizapp/kwiz-dotfiles) with packages that contain configurations that we can reuse across the entire organization. See the [packages](https://github.com/kwizapp/kwiz-dotfiles/packages) for more information.
 
 ## Static Analysis
 
@@ -62,10 +60,5 @@ To ensure good code quality, we use the Sonarcloud platform to run static analys
 
 ## Issue and Pull Request Templates
 
-mention that we use templates for issues / PRs etc to show that we always require tests, docu etc
+To work with uniform issue and pull request descriptions and to guarantee that every step of our workflow has been followed before new changes are introduced into the code base, we use custom [Templates](https://github.com/kwizapp/.github) providing the structure and check lists for issues and pull requests. Amongst others, they require that tests haven been written/adjusted and that the documentation has been extended. Read more about testing [here](https://github.com/kwizapp/kwiz/wiki/Testing).
 
-[Testing](https://github.com/kwizapp/kwiz/wiki/Testing)
-
-## Consistency
-
-To ensure consistency of linting and formatting rules across repositories, we have created an auxiliary [repository](https://github.com/kwizapp/kwiz-dotfiles) with packages that contain configurations that we can reuse across the entire organization. See the [packages](https://github.com/kwizapp/kwiz-dotfiles/packages) for more information.
