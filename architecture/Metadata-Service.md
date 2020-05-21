@@ -1,5 +1,3 @@
-TODO: add basic repo structure overview in REPO
-
 ![Metadata Service](architecture/Metadata-Service.png)
 
 The **Metadata Service** provides an API for movie metadata, such as the movie's title, revenue, release date etc.
